@@ -18,11 +18,11 @@ I engineer backend systems, low-level network diagnostic tooling, and determinis
 
 ### Flagship Systems & Open Source Projects
 
-#### 🌐 [Network Protocol & Intelligence Suite](https://github.com/abdelrahmanabuzed-onepice/network-protocol-suite)
-High-throughput network diagnostic engine for TCP/SMTP service verification, multi-blacklist DNSBL audits, ASN routing analysis, and in-flight SOCKS5 session recovery.
-- Measures sub-millisecond banner greeting latencies across SMTP/IMAP servers.
-- Evaluates IP reputation in parallel across Spamhaus, Barracuda, and SpamCop.
-- Built-in session healing worker with automatic proxy pool rotation upon transient socket drop.
+#### 🌐 [Network Protocol Auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor)
+Network diagnostic suite for TCP/SMTP/SPF/DMARC verification, multi-blacklist DNSBL audits, HTTP latency breakdown, and SOCKS5 probing.
+- Measures SMTP banner greeting latencies and resolver benchmark timings.
+- Evaluates IP reputation across DNSBL providers and validates socket health.
+- Run: `pip install -e . && netprotocol-cli --help`
 
 #### 🛡️ [BugHunter AI — Local Security Workstation](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai)
 Air-gapped reconnaissance and threat intelligence desktop workstation powered by local LLMs (`qwen2.5`) and CustomTkinter.
@@ -36,8 +36,8 @@ Lightweight incident response and host telemetry engine for Windows environments
 - Parses Windows Security Event logs for brute-force logon bursts (Event ID 4625).
 - Zero-dependency sanitization and indicator defanging for incident documentation.
 
-#### 📦 [100 Modular Automation Arsenals](https://github.com/abdelrahmanabuzed-onepice)
-A collection of 10 specialized, domain-driven engineering toolkits covering Windows systems administration, cybersecurity recon, network protocols, data pipelines, and developer productivity.
+#### 📦 [17 Open-Source Repositories & Modular Toolkits](https://github.com/abdelrahmanabuzed-onepice?tab=repositories)
+A collection of 17 repositories including 10 modular Python toolkits covering systems administration, cybersecurity recon, network protocols, data pipelines, PDF utilities, and daily automations.
 
 ---
 
@@ -63,11 +63,11 @@ A collection of 10 specialized, domain-driven engineering toolkits covering Wind
 
 ### Curated Pinned Repositories
 
-| # | Repository | Description | Key Focus |
+| # | Repository | Description | Run Command |
 |---|---|---|---|
-| 1 | [network-protocol-suite](https://github.com/abdelrahmanabuzed-onepice/network-protocol-suite) | High-throughput SMTP banner diagnostics, DNSBL reputation audits, and resilient SOCKS5 healing. | Network Protocols, RFC 5321, SOCKS5, AsyncIO |
-| 2 | [bughunter-ai](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai) | Desktop security workstation pairing automated reconnaissance with offline local LLM triage. | Security Recon, Local AI, Ollama, SQLite |
-| 3 | [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit) | Host defense telemetry, suspicious process inspection, and Windows event log auditing. | Incident Response, Event Logs, Process Telemetry |
-| 4 | [sysadmin-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/sysadmin-automation-arsenal) | Production system supervision, crash watchdog, storage hygiene, and service healing daemons. | SysAdmin, Service Supervision, Process Health |
-| 5 | [cybersecurity-recon-toolkit](https://github.com/abdelrahmanabuzed-onepice/cybersecurity-recon-toolkit) | Multi-threaded port probing, service fingerprinting, OSINT, and attack surface enumeration. | Port Scanner, OSINT, TCP Probing |
-| 6 | [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) | Zero-dependency standalone Python utilities for daily system administration and developer workflows. | Developer Ergonomics, Zero Dependencies, CLI |
+| 1 | [network-protocol-auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor) | SMTP/SPF/DMARC diagnostics, DNSBL audits, HTTP latency & SOCKS5 probing. | `netprotocol-cli --help` |
+| 2 | [blue-team-defense-toolkit](https://github.com/abdelrahmanabuzed-onepice/blue-team-defense-toolkit) | Host defense telemetry, file entropy, YARA/IoC scanning, and indicator defanging. | `blueteam-cli --help` |
+| 3 | [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) | PDF merge/split, metadata scrubbing, text extraction, encryption & watermarks. | `pdf-tools-cli --help` |
+| 4 | [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations) | Automated opportunity radar, repository health checks, and scheduled digests. | `r1-radar --dry-run` |
+| 5 | [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) | Host telemetry, disk space guard, process sentinel, and service watchdogs. | `sysadmin-cli --help` |
+| 6 | [recon-osint-arsenal](https://github.com/abdelrahmanabuzed-onepice/recon-osint-arsenal) | Multi-threaded port probing, security headers, TLS/CT, and OSINT enumeration. | `recon-cli --help` |
