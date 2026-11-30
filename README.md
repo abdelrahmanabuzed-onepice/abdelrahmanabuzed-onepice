@@ -2,7 +2,7 @@
 
 **Systems & Backend Engineer** — Network Protocols • Systems Automation • Resilient Runtimes  
 Mansoura, Egypt • Open to Worldwide Remote Engineering Roles & Relocation  
-[Email](mailto:abdelrahman.abuzed@gmail.com) • [GitHub](https://github.com/abdelrahmanabuzed-onepice) • [LinkedIn](https://linkedin.com/in/abdelrahmanabuzed)
+[Email](mailto:abdelrahman.abuzed@gmail.com) • [GitHub](https://github.com/abdelrahmanabuzed-onepice) • [LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
 
 ---
 
