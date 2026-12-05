@@ -1,83 +1,62 @@
 # Abdelrahman Abouzed
 
-**Python Automation • Network Diagnostics • IT Support**
+**Python Automation • Systems & Network Diagnostics • Security Tooling**
 
-Mansoura, Egypt • Cairo on-site roles require accommodation.
+Mansoura, Egypt • Cairo on-site roles require accommodation.  
 [Email](mailto:abdelrahman.abuzed@gmail.com) • [GitHub](https://github.com/abdelrahmanabuzed-onepice) • [LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
 
 ---
 
-### Project Focus
+### Engineering Focus
 
-My portfolio includes Python automation, network diagnostic utilities and a desktop security application with configurable AI providers. I focus on explicit timeouts, structured errors and reproducible local tests.
-
-- **Network diagnostics:** SMTP greeting parsing and server-signature classification, with local TCP fixtures covering successful greetings, temporary errors and timeouts.
-- **State persistence:** SQLite with WAL mode and a configured busy timeout. A temporary-database experiment verified reads of committed data during an uncommitted write and rollback behavior.
-- **Retry handling:** A callable retry/backoff helper with an optional fallback callback; focused tests cover transient exceptions and retry exhaustion.
+I build deterministic CLI utilities, local FastAPI/SQLite WAL services, cross-platform `.NET 8` desktop tools, and security/network diagnostic suites—grounded in explicit timeouts, structured errors, privacy redaction (`[REDACTED-IP]`), and reproducible local test suites.
 
 ---
 
-### Flagship Systems & Open Source Projects
+### Live GitHub Flagships
 
-#### 🌐 [Network Protocol Auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor)
-Network diagnostic suite for TCP/SMTP/SPF/DMARC verification, multi-blacklist DNSBL audits, HTTP latency breakdown, and SOCKS5 probing.
-- Measures SMTP banner greeting latencies and resolver benchmark timings.
-- Evaluates IP reputation across DNSBL providers and validates socket health.
-- Run: `pip install -e . && netprotocol-cli --help`
+#### 🖥️ [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`v1.25.0`) & [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`v1.24.2`)
+Cross-platform **.NET 8** hardware telemetry, thermal/power profile control, memory optimization, and host diagnostics command center (**WPF-UI** on Windows + **Avalonia UI 11** on Linux).
+- **Verified Suite:** `108` xUnit tests (`79` `PCMan.Tests` + `29` `PCMan.Linux.Tests`), `0` build warnings/errors, automated GitHub Actions CI, and pre-built binaries on [GitHub Releases](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
+- **Capabilities:** Live CPU/GPU/RAM & thermal/fan telemetry (`LibreHardwareMonitorLib`/WMI on Windows; `/proc` & `hwmon` on Linux), RAM working-set trimming, power/governor profiles, and event/journal log exports.
 
-#### 🛡️ [BugHunter AI — Security Workstation](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai)
-Python security workstation with a CustomTkinter interface, SQLite storage, and configurable Ollama, Gemini and OpenAI analysis routes.
-- Orchestrates multi-phase target profiling: DNS mapping, HTTP security headers, CORS verification, and ExploitDB correlation.
-- Supports Ollama analysis through a configurable endpoint. Local inference requires a local endpoint and installed model; optional cloud providers and reconnaissance/intelligence integrations can contact external services.
-- Generates structured HTML and JSON executive audit reports.
+#### 🛡️ [BugHunter AI](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai)
+Desktop reconnaissance and vulnerability triage workstation built with **Python**, **CustomTkinter GUI**, **SQLite3**, and configurable **Ollama**, **Gemini**, and **OpenAI** analysis routes.
+- **Verified Suite:** `27/27` Pytest + GitHub Actions CI.
+- **Capabilities:** Multi-phase target probing (DNS, WHOIS, security headers, CORS, ExploitDB/CVE correlation) and standalone HTML/JSON audit reports. Local AI triage requires an active Ollama endpoint and model; external recon/cloud AI routes are optional.
 
-#### ⚡ [Systems & Windows Forensics Toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit)
-Lightweight incident response and host telemetry engine for Windows environments.
-- Lists a bounded sample of running processes and flags selected command-line patterns, including encoded commands and bypass strings.
-- Retrieves a bounded list of failed-logon events (Event ID 4625) from Windows Security logs; no burst-detection threshold is implemented.
-- Zero-dependency sanitization and indicator defanging for incident documentation.
+#### ⚙️ [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations)
+Automated opportunity radar, repository health checks, and scheduled workflow digests (`r1-radar --dry-run`).
+- **Verified Suite:** `197` unit tests + `152` E2E tests.
 
-#### 🖥️ [PCMan Cryo Pro — Windows & Linux Hardware Command Center](https://github.com/abdelrahmanabuzed-onepice/PCMan)
-Cross-platform **.NET 8** desktop utility (**WPF-UI** on Windows + **Avalonia UI** in [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux)) for thermal, memory, gaming, and host diagnostics.
-- Live CPU/GPU/RAM telemetry, thermal zone & fan RPM monitoring, Global Health Score, and RAM working-set trimming.
-- Power & cooling presets, Steam/Epic library launcher, TCP port/ping guard, and `SFC`/`DISM`/`journalctl` log scanning.
-- Pre-built Windows (Standalone & Lite) and Linux executables available on [GitHub Releases](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
+#### 🌐 [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) & ⚡ [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit)
+- **network-intel-suite:** Network intelligence and protocol diagnostic tooling (SMTP/DNS/socket health checks).
+- **windows-forensics-toolkit:** Lightweight Windows host triage—bounded process inspection for suspicious command-line patterns, failed-logon retrieval (Event ID 4625), and zero-dependency indicator defanging.
 
-#### 📦 [19 Open-Source Repositories & Modular Toolkits](https://github.com/abdelrahmanabuzed-onepice?tab=repositories)
-A collection of 19 repositories including 10 modular Python toolkits, cross-platform .NET 8 desktop tooling (`PCMan` & `PCMan.Linux`), cybersecurity recon, network protocols, data pipelines, PDF utilities, and daily automations.
+#### 📦 [100-python-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/100-python-automation-arsenal), [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) & 10 Modular PEP 621 Toolkits
+19 public repositories in total, pairing standalone zero-dependency utilities (`everyday-dev-tools`), the consolidated `100-python-automation-arsenal`, and 10 installable PEP 621 Python packages:
+- [network-protocol-auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor) (`netprotocol-cli`) • [blue-team-defense-toolkit](https://github.com/abdelrahmanabuzed-onepice/blue-team-defense-toolkit) (`blueteam-cli`) • [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) (`sysadmin-cli`)
+- [recon-osint-arsenal](https://github.com/abdelrahmanabuzed-onepice/recon-osint-arsenal) (`recon-cli`) • [reverse-engineering-triage](https://github.com/abdelrahmanabuzed-onepice/reverse-engineering-triage) • [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) (`pdf-tools-cli`)
+- [data-pipeline-automation](https://github.com/abdelrahmanabuzed-onepice/data-pipeline-automation) • [developer-velocity-suite](https://github.com/abdelrahmanabuzed-onepice/developer-velocity-suite) • [local-ai-prompt-toolkit](https://github.com/abdelrahmanabuzed-onepice/local-ai-prompt-toolkit) • [web-scraping-lead-intel](https://github.com/abdelrahmanabuzed-onepice/web-scraping-lead-intel)
 
 ---
 
-### Demonstrated Project Techniques
+### Staged Portfolio Systems *(Local Git-Ready — Pending GitHub Repo Creation)*
 
-| Area | Evidence |
-|---|---|
-| **Python tools** | Command-line utilities, explicit timeouts, structured results and bounded thread pools. |
-| **SQLite** | WAL mode, busy timeout, and temporary-fixture checks of committed reads and rollback. |
-| **SQLite storage checks** | Focused temporary-DB test for redaction, duplicate-action idempotency and literal SQL-looking input. |
-| **Data import** | Focused project test loaded two CSV fixture rows into a temporary SQLite database; no analytics or throughput claim. |
-| **Networking** | Local TCP greeting tests; SMTP 220/421 handling and timeout behavior. |
-| **Verification** | Focused pytest checks, temporary files/databases and mocked HTTP routing. |
+> These 5 systems are built, initialized in local Git, and verified with offline/loopback test suites; public GitHub repositories are pending creation.
 
-These checks cover specific behaviors; they do not establish production scale, full protocol compliance or end-to-end security guarantees.
-
----
-
-### Engineering Principles
-
-1. **Explicit Dependencies:** Document local runtime requirements and any optional external services instead of assuming every feature works offline.
-2. **Explicit Error Handling:** Use timeout boundaries, structured errors and cleanup; verify selected failure paths with local fixtures.
-3. **Protocol-Level Understanding:** Prefer inspecting raw packet frames and socket states over trusting high-level, opaque abstractions.
+| System | Verified Suite | Architecture & Scope |
+|---|---|---|
+| `netsentinel-command` | `41/41` Pytest (loopback & mocked offline suite, Python 3.9 & 3.11) | FastAPI + SQLite WAL network & security auditor: concurrent TCP port scanning (`2.5s` default port timeout), RTT jitter, DNS/SPF/DMARC, TLS cert inspection, HTTP header grading (`A+`–`F`), and `[REDACTED-IP]` scrubbing. |
+| `localai-bench-studio` | `16/16` Pytest (local `127.0.0.1` Ollama/OpenAI mock servers + live uvicorn) | FastAPI + `httpx` + SQLite WAL benchmark HUD measuring TTFT, total latency, and tokens/sec across local Ollama and OpenAI-compatible `llama-server` endpoints with `psutil` telemetry and redacted exports. |
+| `logpulse-forensics` | `25/25` Pytest | Zero-dependency Python stdlib streaming analyzer for Nginx/Apache, Syslog/journalctl, Windows Event CSV, and JSONL logs with sliding-window burst/auth-spike triage, p95 latency outliers, and secret/`[REDACTED-IP]` scrubbing. |
+| `rproxy-sentinel` | `24/24` Pytest | Zero-dependency Python `asyncio` TCP reverse proxy and load balancer (`round_robin` / `least_connections`) with active TCP health probes, 3-state circuit breaker (`CLOSED` → `OPEN` → `HALF_OPEN`), and `127.0.0.1` JSON telemetry. |
+| `qa-playwright-api-starter` | `13/13` Pytest (`8` `httpx` API + `5` Chromium E2E) | Self-contained QA harness pairing a FastAPI + SQLite WAL bug tracker with `httpx` REST integration checks, headless Chromium E2E (desktop + `390x844` mobile), and `reports/junit.xml` + `reports/report.html` output. |
 
 ---
 
-### Curated Pinned Repositories
+### Verification & Engineering Discipline
 
-| # | Repository | Description | Run Command |
-|---|---|---|---|
-| 1 | [network-protocol-auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor) | SMTP/SPF/DMARC diagnostics, DNSBL audits, HTTP latency & SOCKS5 probing. | `netprotocol-cli --help` |
-| 2 | [blue-team-defense-toolkit](https://github.com/abdelrahmanabuzed-onepice/blue-team-defense-toolkit) | File entropy triage, custom byte/regex signature matching, extracted indicator strings, and URL defanging. | `blueteam-cli --help` |
-| 3 | [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) | PDF merge/split, metadata scrubbing, text extraction, encryption & watermarks. | `pdf-tools-cli --help` |
-| 4 | [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations) | Automated opportunity radar, repository health checks, and scheduled digests. | `r1-radar --dry-run` |
-| 5 | [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) | Host telemetry, disk space guard, process sentinel, and service watchdogs. | `sysadmin-cli --help` |
-| 6 | [recon-osint-arsenal](https://github.com/abdelrahmanabuzed-onepice/recon-osint-arsenal) | Multi-threaded port probing, security headers, TLS/CT, and OSINT enumeration. | `recon-cli --help` |
+- **Bound to Localhost & Explicit Timeouts:** Local dashboards/telemetry bind to `127.0.0.1` by default; socket and HTTP probes enforce explicit timeouts and cleanup.
+- **SQLite Concurrency & Redaction:** Services use `PRAGMA journal_mode=WAL` with explicit busy timeouts and redact secrets, URL userinfo, and public IPv4 literals as `[REDACTED-IP]`.
+- **Scope Honesty:** Automated tests verify behavior under local fixtures, loopback servers, and mocked routes; they do not imply external production SLA guarantees without live deployment testing.
