@@ -21,9 +21,9 @@ Cross-platform **.NET 8** hardware telemetry, thermal/power profile control, mem
 - **Capabilities:** Live CPU/GPU/RAM & thermal/fan telemetry (`LibreHardwareMonitorLib`/WMI on Windows; `/proc` & `hwmon` on Linux), RAM working-set trimming, power/governor profiles, and event/journal log exports.
 
 #### 🛡️ [BugHunter AI](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai)
-Desktop reconnaissance and vulnerability triage workstation built with **Python**, **CustomTkinter GUI**, **SQLite3**, and configurable **Ollama**, **Gemini**, and **OpenAI** analysis routes.
-- **Verified Suite:** `27/27` Pytest + GitHub Actions CI.
-- **Capabilities:** Multi-phase target probing (DNS, WHOIS, security headers, CORS, ExploitDB/CVE correlation) and standalone HTML/JSON audit reports. Local AI triage requires an active Ollama endpoint and model; external recon/cloud AI routes are optional.
+Desktop and CLI (`v2.0 --target`) reconnaissance, Defensive Security Posture Audit, and vulnerability triage workstation built with **Python**, **CustomTkinter GUI**, **SQLite3**, and configurable **Ollama**, **Gemini**, and **OpenAI** analysis routes.
+- **Verified Suite:** `35/35` Pytest (Python `3.9` & `3.11`) + GitHub Actions CI.
+- **Capabilities:** Multi-phase target probing (DNS, WHOIS, security headers, CORS, Defensive Security Posture Audit), CISA KEV / OWASP CWE mapping, ExploitDB/CVE correlation, corrected HackerOne URLs, and standalone HTML/JSON audit reports. Local AI triage requires an active Ollama endpoint and model; external recon/cloud AI routes are optional.
 
 #### ⚙️ [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations)
 Automated opportunity radar, repository health checks, and scheduled workflow digests (`r1-radar --dry-run`).
@@ -47,9 +47,9 @@ Automated opportunity radar, repository health checks, and scheduled workflow di
 
 | System | Verified Suite | Architecture & Scope |
 |---|---|---|
-| `netsentinel-command` | `41/41` Pytest (loopback & mocked offline suite, Python 3.9 & 3.11) | FastAPI + SQLite WAL network & security auditor: concurrent TCP port scanning (`2.5s` default port timeout), RTT jitter, DNS/SPF/DMARC, TLS cert inspection, HTTP header grading (`A+`–`F`), and `[REDACTED-IP]` scrubbing. |
-| `localai-bench-studio` | `16/16` Pytest (local `127.0.0.1` Ollama/OpenAI mock servers + live uvicorn) | FastAPI + `httpx` + SQLite WAL benchmark HUD measuring TTFT, total latency, and tokens/sec across local Ollama and OpenAI-compatible `llama-server` endpoints with `psutil` telemetry and redacted exports. |
-| `logpulse-forensics` | `25/25` Pytest | Zero-dependency Python stdlib streaming analyzer for Nginx/Apache, Syslog/journalctl, Windows Event CSV, and JSONL logs with sliding-window burst/auth-spike triage, p95 latency outliers, and secret/`[REDACTED-IP]` scrubbing. |
+| `netsentinel-command` | `43/43` Pytest (loopback, mocked offline & live Playwright Chromium E2E up to `320px`, Python `3.9` & `3.11`) | FastAPI + SQLite WAL network & security auditor: `Full Sweep` HUD tab, concurrent TCP port scanning (`2.5s` default port timeout), RTT jitter, DNS/SPF/DMARC, TLS cert inspection, HTTP header grading (`A+`–`F`), and `[REDACTED-IP]` scrubbing. |
+| `localai-bench-studio` | `17/17` Pytest (local `127.0.0.1` Ollama/OpenAI mock servers, live uvicorn & Playwright Chromium E2E across `375x812` & `1280x800`) | FastAPI + `httpx` + SQLite WAL benchmark HUD measuring TTFT, total latency, and tokens/sec across local Ollama and OpenAI-compatible `llama-server` endpoints with `psutil` telemetry and redacted exports. |
+| `logpulse-forensics` | `30/30` Pytest (incl. Chromium `report.html` DOM check) | Zero-dependency Python stdlib streaming analyzer for Nginx/Apache, Syslog/journalctl, Windows Event CSV, and JSONL logs with sliding-window burst/auth-spike triage, p95 latency outliers, and secret + public IPv4/IPv6 `[REDACTED-IP]` scrubbing. |
 | `rproxy-sentinel` | `24/24` Pytest | Zero-dependency Python `asyncio` TCP reverse proxy and load balancer (`round_robin` / `least_connections`) with active TCP health probes, 3-state circuit breaker (`CLOSED` → `OPEN` → `HALF_OPEN`), and `127.0.0.1` JSON telemetry. |
 | `qa-playwright-api-starter` | `13/13` Pytest (`8` `httpx` API + `5` Chromium E2E) | Self-contained QA harness pairing a FastAPI + SQLite WAL bug tracker with `httpx` REST integration checks, headless Chromium E2E (desktop + `390x844` mobile), and `reports/junit.xml` + `reports/report.html` output. |
 
@@ -58,5 +58,5 @@ Automated opportunity radar, repository health checks, and scheduled workflow di
 ### Verification & Engineering Discipline
 
 - **Bound to Localhost & Explicit Timeouts:** Local dashboards/telemetry bind to `127.0.0.1` by default; socket and HTTP probes enforce explicit timeouts and cleanup.
-- **SQLite Concurrency & Redaction:** Services use `PRAGMA journal_mode=WAL` with explicit busy timeouts and redact secrets, URL userinfo, and public IPv4 literals as `[REDACTED-IP]`.
+- **SQLite Concurrency & Redaction:** Services use `PRAGMA journal_mode=WAL` with explicit busy timeouts and redact secrets, URL userinfo, and public IPv4/IPv6 literals as `[REDACTED-IP]`.
 - **Scope Honesty:** Automated tests verify behavior under local fixtures, loopback servers, and mocked routes; they do not imply external production SLA guarantees without live deployment testing.
