@@ -17,13 +17,13 @@ I build deterministic CLI utilities, local FastAPI/SQLite WAL services, cross-pl
 
 #### 🖥️ [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`v1.25.0`) & [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`v1.24.2`)
 Cross-platform **.NET 8** hardware telemetry, thermal/power profile control, memory optimization, and host diagnostics command center (**WPF-UI** on Windows + **Avalonia UI 11** on Linux).
-- **Verified Suite:** `108` xUnit tests (`79` `PCMan.Tests` + `29` `PCMan.Linux.Tests`), `0` build warnings/errors, automated GitHub Actions CI, and pre-built binaries on [GitHub Releases](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
-- **Capabilities:** Live CPU/GPU/RAM & thermal/fan telemetry (`LibreHardwareMonitorLib`/WMI on Windows; `/proc` & `hwmon` on Linux), RAM working-set trimming, power/governor profiles, and event/journal log exports.
+- **Verified Suite:** `141` xUnit tests (`112` `PCMan.Tests` at commit `79fb2fd` + `29` `PCMan.Linux.Tests` at commit `41860b0`), `0` build warnings/errors, automated GitHub Actions CI, and pre-built binaries on [GitHub Releases](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
+- **Capabilities:** Live CPU/GPU/RAM & thermal/fan telemetry (`LibreHardwareMonitorLib`/WMI on Windows; `/proc` & `hwmon` on Linux), RAM working-set trimming, power/governor profiles, event/journal log exports, plus Wave 3–6 modules (`MiniHudWindow`, `ThemeHelper`, `ActivityLogService`, `SecurityAuditService`, `SystemInspectorService`, `PowerUserService`).
 
 #### 🛡️ [BugHunter AI](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai)
 Desktop and CLI (`v2.0 --target`) reconnaissance, Defensive Security Posture Audit, and vulnerability triage workstation built with **Python**, **CustomTkinter GUI**, **SQLite3**, and configurable **Ollama**, **Gemini**, and **OpenAI** analysis routes.
-- **Verified Suite:** `35/35` Pytest (Python `3.9` & `3.11`) + GitHub Actions CI.
-- **Capabilities:** Multi-phase target probing (DNS, WHOIS, security headers, CORS, Defensive Security Posture Audit), CISA KEV / OWASP CWE mapping, ExploitDB/CVE correlation, corrected HackerOne URLs, and standalone HTML/JSON audit reports. Local AI triage requires an active Ollama endpoint and model; external recon/cloud AI routes are optional.
+- **Verified Suite:** `61/61` Pytest (Python `3.9` & `3.11`, commit `5bf21bf`) + GitHub Actions CI.
+- **Capabilities:** Multi-phase target probing (DNS, WHOIS, security headers, CORS, Defensive Security Posture Audit), CISA KEV / OWASP CWE mapping, NVD CVE correlation, corrected HackerOne URLs, and standalone HTML/JSON audit reports. Local AI triage requires an active Ollama endpoint and model; external recon/cloud AI routes are optional.
 
 #### ⚙️ [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations)
 Automated opportunity radar, repository health checks, and scheduled workflow digests (`r1-radar --dry-run`).
