@@ -30,7 +30,7 @@ Automated opportunity radar, repository health checks, and scheduled workflow di
 - **Verified Suite:** `197` unit tests + `152` E2E tests.
 
 #### 🌐 [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) & ⚡ [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit)
-- **network-intel-suite:** Network intelligence and protocol diagnostic tooling (SMTP/DNS/socket health checks).
+- **network-intel-suite:** TCP/SMTP banner probing, multi-DNSBL reputation scans, ASN/ISP intelligence, and in-flight session healing.
 - **windows-forensics-toolkit:** Lightweight Windows host triage—bounded process inspection for suspicious command-line patterns, failed-logon retrieval (Event ID 4625), and zero-dependency indicator defanging.
 
 #### 📦 [100-python-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/100-python-automation-arsenal), [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) & 10 Modular PEP 621 Toolkits
