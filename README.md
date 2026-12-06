@@ -21,9 +21,9 @@ I build deterministic CLI utilities, local FastAPI/SQLite WAL services, cross-pl
 
 ## Live GitHub Flagships
 
-### 🖥️ [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`v1.25.0`) & [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`v1.24.2`)
+### 🖥️ [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`v2.30.0`) & [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`v1.24.2`)
 Cross-platform **.NET 8** hardware telemetry, thermal/power profile control, memory optimization, startup persistence auditing, and host diagnostics command center (**WPF-UI** on Windows + **Avalonia UI 11** on Linux, alongside unified **`PCMan-v3`** diagnostics).
-- **Verified Suite:** `178` xUnit tests (`121` `PCMan.Tests` + `38` `PCMan.Linux.Tests` + `19` `PCMan-v3.Tests`), `0` build warnings/errors, automated GitHub Actions CI, and pre-built binaries on [PCMan Latest Release](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
+- **Verified Suite:** `182` xUnit tests (`123` `PCMan.Tests` + `39` `PCMan.Linux.Tests` + `20` `PCMan-v3.Tests`), `0` build warnings/errors, automated GitHub Actions CI, and pre-built binaries on [PCMan Latest Release](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
 - **Capabilities:** Live CPU/GPU/RAM & thermal/fan telemetry (`LibreHardwareMonitorLib`/WMI on Windows; `/proc` & `hwmon` on Linux), RAM working-set trimming, power/governor profiles, cron/`LD_PRELOAD`/`LSASS RunAsPPL`/`RunOnce` persistence & hardening audits, IPv4/IPv6 + token/user redaction, and safe HTML/JSON/CSV/Markdown exports.
 
 ### 🛡️ [BugHunter AI](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai)
@@ -32,17 +32,17 @@ Desktop and CLI (`v2.0 --target`) reconnaissance, Defensive Security Posture Aud
 - **Capabilities:** Multi-phase target probing (DNS, WHOIS, security headers, CORS, Defensive Security Posture Audit, template-literal/comment/event XSS & CSP bypass grading), CISA KEV / OWASP CWE mapping, NVD CVE correlation, and standalone HTML/Markdown/JSON audit reports. Local AI triage requires an active Ollama endpoint and model; external recon/cloud AI routes are optional.
 
 ### ⚙️ [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations)
-Automated opportunity radar (Nafezly, Kafiil, Mostaql, Wuzzuf, RemoteOK & WeWorkRemotely), token/user/IP redaction guard (`_TOKEN_PREFIX_RE`), CSP/COOP-hardened local hub, host posture advisories, and scheduled workflow digests (`r1-radar --dry-run`).
-- **Verified Suite:** `203` Pytest unit/E2E tests.
+Automated opportunity radar (Nafezly, Kafiil, Mostaql, Wuzzuf, RemoteOK & WeWorkRemotely) with DNS-rebinding/redirect SSRF guards, token/user/IP redaction (`_TOKEN_PREFIX_RE`), CSP/COOP-hardened local hub, LSASS RunAsPPL & WDigest host posture advisories, and scheduled workflow digests (`r1-radar --dry-run`).
+- **Verified Suite:** `206` Pytest unit/E2E tests.
 
 ### 🌐 [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) & ⚡ [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit)
 - **network-intel-suite (`23` Pytest, `-W error` & `cp1252`):** TCP/SMTP/MTA banner probing, STARTTLS & verified TLS expiry inspection, local-IP-safe multi-DNSBL reputation scans & RFC 7208/7489 SPF/DMARC audits, ASN/ISP intelligence, strict IPv4/IPv6/secret/user redaction, and Markdown export.
 - **windows-forensics-toolkit (`22` Pytest, `-W error` & `cp1252`):** Lightweight Windows host triage—nested `-EncodedCommand` & LOLBin/Defender-tamper/persistence command inspection (incl. LSASS credential-dump triage), LSASS PPL & WDigest hardening checks, user/token/IPv4/IPv6 defanging, and `--markdown` IR export.
 
 ### 📦 [100-python-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/100-python-automation-arsenal) (`26` Pytest), [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) (`29` Pytest) & 10 Modular PEP 621 Toolkits
-19 public repositories in total, pairing standalone utilities (`everyday-dev-tools`), the consolidated `100-python-automation-arsenal` (incl. SSRF-guarded SEO/@graph auditor), and 10 installable PEP 621 Python packages (`239` total Pytest across all 10 packages):
-- [network-protocol-auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor) (`netprotocol-cli`, `30` Pytest) • [blue-team-defense-toolkit](https://github.com/abdelrahmanabuzed-onepice/blue-team-defense-toolkit) (`blueteam-cli`, `19` Pytest) • [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) (`sysadmin-cli`, `24` Pytest)
-- [recon-osint-arsenal](https://github.com/abdelrahmanabuzed-onepice/recon-osint-arsenal) (`recon-cli`, `22` Pytest) • [reverse-engineering-triage](https://github.com/abdelrahmanabuzed-onepice/reverse-engineering-triage) (`27` Pytest) • [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) (`pdf-tools-cli`, `22` Pytest)
+19 public repositories in total, pairing standalone utilities (`everyday-dev-tools`), the consolidated `100-python-automation-arsenal` (incl. SSRF-guarded SEO/@graph auditor), and 10 installable PEP 621 Python packages (`242` total Pytest across all 10 packages):
+- [network-protocol-auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor) (`netprotocol-cli`, `31` Pytest) • [blue-team-defense-toolkit](https://github.com/abdelrahmanabuzed-onepice/blue-team-defense-toolkit) (`blueteam-cli`, `20` Pytest) • [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) (`sysadmin-cli`, `24` Pytest)
+- [recon-osint-arsenal](https://github.com/abdelrahmanabuzed-onepice/recon-osint-arsenal) (`recon-cli`, `22` Pytest) • [reverse-engineering-triage](https://github.com/abdelrahmanabuzed-onepice/reverse-engineering-triage) (`27` Pytest) • [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) (`pdf-tools-cli`, `23` Pytest)
 - [data-pipeline-automation](https://github.com/abdelrahmanabuzed-onepice/data-pipeline-automation) (`26` Pytest) • [developer-velocity-suite](https://github.com/abdelrahmanabuzed-onepice/developer-velocity-suite) (`24` Pytest) • [local-ai-prompt-toolkit](https://github.com/abdelrahmanabuzed-onepice/local-ai-prompt-toolkit) (`22` Pytest) • [web-scraping-lead-intel](https://github.com/abdelrahmanabuzed-onepice/web-scraping-lead-intel) (`23` Pytest)
 
 ---
