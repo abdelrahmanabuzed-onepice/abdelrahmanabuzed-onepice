@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Abdelrahman Abouzed Engineering Portfolio Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#111827" stroke="#1e293b" stroke-width="2"/>
+  <rect x="64" y="64" width="1072" height="8" rx="4" fill="url(#acc)"/>
+  <text x="112" y="168" fill="#38bdf8" font-family="Segoe UI, system-ui, sans-serif" font-size="24" font-weight="700">@abdelrahmanabuzed-onepice &#x2022; OPEN-SOURCE SECURITY &amp; AUTOMATION</text>
+  <text x="112" y="250" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="60" font-weight="800">Abdelrahman Abouzed</text>
+  <text x="112" y="316" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="30" font-weight="500">Systems, Network Diagnostics &amp; Security Automation Engineer</text>
+  <text x="112" y="388" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="24">Python CLIs &#x2022; .NET 8 Telemetry (Windows/Linux) &#x2022; FastAPI HUDs &#x2022; DFIR &amp; TLS Auditing</text>
+  <rect x="112" y="446" width="330" height="56" rx="12" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="277" y="482" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, system-ui, sans-serif" font-size="24" font-weight="700">18 Indexed Repositories</text>
+  <rect x="466" y="446" width="340" height="56" rx="12" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="1.5"/>
+  <text x="636" y="482" text-anchor="middle" fill="#34d399" font-family="Segoe UI, system-ui, sans-serif" font-size="24" font-weight="700">Deterministic &amp; Verified</text>
+</svg>

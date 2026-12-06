@@ -1,0 +1,37 @@
+# Abdelrahman Abouzed (abdelrahmanabuzed-onepice)
+
+> Systems, Network Diagnostics & Security Automation Engineer — Mansoura, Egypt
+
+Software and security tooling engineer building deterministic Python CLIs, .NET 8 cross-platform hardware telemetry apps, FastAPI diagnostic dashboards, and forensic triage toolkits.
+
+- Canonical Portfolio: https://abdelrahmanabuzed-onepice.github.io/
+- GitHub Profile: https://github.com/abdelrahmanabuzed-onepice
+- LinkedIn: https://www.linkedin.com/in/abdelrahman-abouzed/
+
+## Core Expertise
+- Python Automation
+- Cybersecurity & DFIR
+- .NET 8 Cross-Platform Telemetry
+- Network & TLS Diagnostics
+- FastAPI & Playwright QA
+- Technical SEO & Structured Data
+
+## Open-Source Repositories
+- [100-python-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/100-python-automation-arsenal) (`Python`): Offline-first Python automation, SSRF-guarded SEO/@graph auditing, and Windows DFIR developer productivity tools. [Topics: windows-forensics, incident-response, dfir, ioc-defanger, lolbins, powershell-audit]
+- [bughunter-ai](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai) (`Python`): BugHunter AI v2.0: defensive security posture auditor, Multi-Context XSS engine, CISA KEV/NVD CVE correlator, and report workstation. [Topics: security-audit, defensive-security, cti, cve-correlation, python, customtkinter]
+- [daily_automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations) (`Python`): Python 3.9+ stdlib-first suite featuring job-opportunity radar, host security checks, token/IP redaction, and safe CSP local dashboards. [Topics: python-automation, cli-tools, productivity, workflow-automation, python, developer-tools]
+- [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) (`Python`): Curated suite of 10 zero-dependency Python CLI utilities solving daily Windows sysadmin, automation, and defensive security workflows. [Topics: windows-sysadmin, persistence-audit, telemetry, scheduled-tasks, python, python-automation]
+- [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) (`Python`): Lightweight Python network diagnostic suite for DNSBL reputation scans, SMTP/MTA banner probing, TLS verification, and ASN intelligence. [Topics: dnsbl, smtp, asn-lookup, banner-grabbing, network-security, python]
+- [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`C#`): PCMan Cryo Pro: .NET 8 cross-platform hardware telemetry, thermal/power profiles, startup auditing, and Windows diagnostics command center. [Topics: dotnet, wpf-ui, avalonia, hardware-monitor, system-telemetry, windows]
+- [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`C#`): PCMan.Linux: .NET 8 + Avalonia UI 11 Linux hardware telemetry, power governors, LD_PRELOAD auditing, Steam launcher, and journalctl viewer. [Topics: dotnet, wpf-ui, avalonia, hardware-monitor, system-telemetry, windows]
+- [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit) (`Python`): Standalone Windows DFIR and incident response toolkit inspecting encoded PowerShell, LOLBins, shadow-copy tampering, and Event 4625 logs. [Topics: windows-forensics, incident-response, dfir, ioc-defanger, lolbins, powershell-audit]
+- [blue-team-defense-toolkit](https://github.com/abdelrahmanabuzed-onepice/blue-team-defense-toolkit) (`Python`): Modular blue-team Python suite for phishing defanging, YARA/LSASS threat triage, SHA-256 hash baselines, firewall audit, and USB forensics. [Topics: windows-forensics, incident-response, dfir, ioc-defanger, lolbins, powershell-audit]
+- [data-pipeline-automation](https://github.com/abdelrahmanabuzed-onepice/data-pipeline-automation) (`Python`): Modular Python suite for formula-safe tabular cleaning, cross-format serialization, strict JSON schema validation, and SQLite/DB ingestion. [Topics: python-automation, cli-tools, productivity, workflow-automation, python, developer-tools]
+- [developer-velocity-suite](https://github.com/abdelrahmanabuzed-onepice/developer-velocity-suite) (`Python`): Engineering productivity toolkit automating release notes, repository health telemetry, code governance, and developer workflow acceleration. [Topics: python-automation, cli-tools, productivity, workflow-automation, python, developer-tools]
+- [local-ai-prompt-toolkit](https://github.com/abdelrahmanabuzed-onepice/local-ai-prompt-toolkit) (`Python`): Local LLM benchmarking (Ollama/Vulkan iGPU), prompt vault templating, jailbreak filtering, SSRF guards, and RAG preprocessing in Python. [Topics: ollama, llm-benchmark, vulkan, fastapi, local-ai, python]
+- [network-protocol-auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor) (`Python`): Python network protocol & SLA auditor for SMTP/SPF/DMARC/DKIM, DNSBL, HTTP latency/TLS interception, SOCKS5 tunnels, and PCAP forensics. [Topics: python, developer-tools, open-source]
+- [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) (`Python`): Offline stream-oriented Python PDF suite for merging/splitting, EXIF/metadata scrubbing, table extraction, and AES/PDF hardening. [Topics: python, developer-tools, open-source]
+- [recon-osint-arsenal](https://github.com/abdelrahmanabuzed-onepice/recon-osint-arsenal) (`Python`): Defensive Python OSINT & attack-surface suite for SSRF-safe HTTP header grading, TLS CT/SAN audit, RDAP/ASN lookup, and CVE correlation. [Topics: osint, certificate-transparency, security-headers, python, recon, developer-tools]
+- [reverse-engineering-triage](https://github.com/abdelrahmanabuzed-onepice/reverse-engineering-triage) (`Python`): Static binary triage and reverse engineering suite analyzing PE/ELF/APK manifests, entropy anomalies, embedded secrets, and strings. [Topics: reverse-engineering, binary-triage, pe-analysis, elf-analysis, python, developer-tools]
+- [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) (`Python`): Windows sysadmin & security telemetry CLI monitoring services, autorun persistence, scheduled tasks, Event IDs 1102/4720, and temp hygiene. [Topics: windows-sysadmin, persistence-audit, telemetry, scheduled-tasks, python, developer-tools]
+- [web-scraping-lead-intel](https://github.com/abdelrahmanabuzed-onepice/web-scraping-lead-intel) (`Python`): SSRF-hardened Python web extraction, MX/SPF verification, link health auditing, JSON-LD SEO telemetry, and structured lead intelligence. [Topics: python, developer-tools, open-source]
