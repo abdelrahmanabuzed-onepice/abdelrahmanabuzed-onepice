@@ -37,7 +37,7 @@ Automated opportunity radar (Nafezly, Kafiil, Mostaql, Wuzzuf, RemoteOK & WeWork
 
 ### 🌐 [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) & ⚡ [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit)
 - **network-intel-suite (`25` Pytest, `-W error` & `cp1252`):** TCP/SMTP/MTA banner probing, STARTTLS & verified TLS expiry inspection, local-IP-safe multi-DNSBL reputation scans & RFC 7208/7489 SPF/DMARC audits, ASN/ISP intelligence, strict IPv4/IPv6/secret/user redaction, and Markdown export.
-- **windows-forensics-toolkit (`23` Pytest, `-W error` & `cp1252`):** Lightweight Windows host triage—nested `-EncodedCommand` & LOLBin/Defender-tamper/persistence command inspection (incl. LSASS credential-dump triage), LSASS PPL & WDigest hardening checks, user/token/IPv4/IPv6 defanging, and `--markdown` IR export.
+- **windows-forensics-toolkit (`24` Pytest, `-W error` & `cp1252`):** Lightweight Windows host triage—nested `-EncodedCommand` & LOLBin/Defender-tamper/persistence command inspection (incl. LSASS credential-dump triage), LSASS PPL & WDigest hardening checks, user/token/IPv4/IPv6 defanging, and `--markdown` IR export.
 
 ### 📦 [100-python-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/100-python-automation-arsenal) (`28` Pytest), [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) (`30` Pytest) & 10 Modular PEP 621 Toolkits
 19 public repositories in total, pairing standalone utilities (`everyday-dev-tools`), the consolidated `100-python-automation-arsenal` (incl. SSRF-guarded SEO/@graph auditor), and 10 installable PEP 621 Python packages (`254` total Pytest across all 10 packages):
