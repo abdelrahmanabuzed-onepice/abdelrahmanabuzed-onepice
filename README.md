@@ -28,18 +28,18 @@ Cross-platform **.NET 8** hardware telemetry, thermal/power profile control, mem
 
 ### 🛡️ [BugHunter AI](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai)
 Desktop and CLI (`v2.0 --target`) reconnaissance, Defensive Security Posture Audit, Smart Multi-Context XSS Engine, and vulnerability triage workstation built with **Python**, **CustomTkinter GUI**, **SQLite3**, and configurable **Ollama**, **Gemini**, and **OpenAI** analysis routes.
-- **Verified Suite:** `91/91` Pytest (Python `3.11`) + GitHub Actions CI.
+- **Verified Suite:** `92/92` Pytest (Python `3.11`) + GitHub Actions CI.
 - **Capabilities:** Multi-phase target probing (DNS, WHOIS, security headers, CORS, Defensive Security Posture Audit, template-literal/comment/event XSS & CSP bypass grading), CISA KEV / OWASP CWE mapping, NVD CVE correlation, and standalone HTML/Markdown/JSON audit reports. Local AI triage requires an active Ollama endpoint and model; external recon/cloud AI routes are optional.
 
 ### ⚙️ [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations)
 Automated opportunity radar (Nafezly, Kafiil, Mostaql, Wuzzuf, RemoteOK & WeWorkRemotely) with DNS-rebinding/redirect SSRF guards, token/user/IP redaction (`_TOKEN_PREFIX_RE`), CSP/COOP-hardened local hub, LSASS RunAsPPL & WDigest host posture advisories, and scheduled workflow digests (`r1-radar --dry-run`).
-- **Verified Suite:** `208` Pytest unit/E2E tests.
+- **Verified Suite:** `210` Pytest unit/E2E tests.
 
 ### 🌐 [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) & ⚡ [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit)
 - **network-intel-suite (`25` Pytest, `-W error` & `cp1252`):** TCP/SMTP/MTA banner probing, STARTTLS & verified TLS expiry inspection, local-IP-safe multi-DNSBL reputation scans & RFC 7208/7489 SPF/DMARC audits, ASN/ISP intelligence, strict IPv4/IPv6/secret/user redaction, and Markdown export.
 - **windows-forensics-toolkit (`24` Pytest, `-W error` & `cp1252`):** Lightweight Windows host triage—nested `-EncodedCommand` & LOLBin/Defender-tamper/persistence command inspection (incl. LSASS credential-dump triage), LSASS PPL & WDigest hardening checks, user/token/IPv4/IPv6 defanging, and `--markdown` IR export.
 
-### 📦 [100-python-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/100-python-automation-arsenal) (`28` Pytest), [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) (`30` Pytest) & 10 Modular PEP 621 Toolkits
+### 📦 [100-python-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/100-python-automation-arsenal) (`28` Pytest), [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) (`31` Pytest) & 10 Modular PEP 621 Toolkits
 19 public repositories in total, pairing standalone utilities (`everyday-dev-tools`), the consolidated `100-python-automation-arsenal` (incl. SSRF-guarded SEO/@graph auditor), and 10 installable PEP 621 Python packages (`254` total Pytest across all 10 packages):
 - [network-protocol-auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor) (`netprotocol-cli`, `32` Pytest) • [blue-team-defense-toolkit](https://github.com/abdelrahmanabuzed-onepice/blue-team-defense-toolkit) (`blueteam-cli`, `21` Pytest) • [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) (`sysadmin-cli`, `26` Pytest)
 - [recon-osint-arsenal](https://github.com/abdelrahmanabuzed-onepice/recon-osint-arsenal) (`recon-cli`, `24` Pytest) • [reverse-engineering-triage](https://github.com/abdelrahmanabuzed-onepice/reverse-engineering-triage) (`28` Pytest) • [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) (`pdf-tools-cli`, `24` Pytest)
