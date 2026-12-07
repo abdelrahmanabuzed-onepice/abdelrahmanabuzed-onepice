@@ -23,7 +23,7 @@ I build deterministic CLI utilities, local FastAPI/SQLite WAL services, cross-pl
 
 ### 🖥️ [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`v2.30.0`) & [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`v1.24.2`)
 Cross-platform **.NET 8** hardware telemetry, thermal/power profile control, memory optimization, startup persistence auditing, and host diagnostics command center (**WPF-UI** on Windows + **Avalonia UI 11** on Linux, alongside unified **`PCMan-v3`** diagnostics).
-- **Verified Suite:** `185` xUnit tests (`125` `PCMan.Tests` + `40` `PCMan.Linux.Tests` + `20` `PCMan-v3.Tests`), `0` build warnings/errors, automated GitHub Actions CI, and pre-built binaries on [PCMan Latest Release](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
+- **Verified Suite:** `187` xUnit tests (`125` `PCMan.Tests` + `40` `PCMan.Linux.Tests` + `22` `PCMan-v3.Tests`), `0` build warnings/errors, automated GitHub Actions CI, and pre-built binaries on [PCMan Latest Release](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
 - **Capabilities:** Live CPU/GPU/RAM & thermal/fan telemetry (`LibreHardwareMonitorLib`/WMI on Windows; `/proc` & `hwmon` on Linux), RAM working-set trimming, power/governor profiles, cron/`LD_PRELOAD`/`LSASS RunAsPPL`/`RunOnce` persistence & hardening audits, IPv4/IPv6 + token/user redaction, and safe HTML/JSON/CSV/Markdown exports.
 
 ### 🛡️ [BugHunter AI](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai)
