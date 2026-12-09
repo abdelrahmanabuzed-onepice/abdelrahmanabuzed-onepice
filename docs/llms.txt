@@ -35,3 +35,22 @@ Software and security tooling engineer building deterministic Python CLIs, .NET 
 - [reverse-engineering-triage](https://github.com/abdelrahmanabuzed-onepice/reverse-engineering-triage) (`Python`): Static binary triage and reverse engineering suite analyzing PE/ELF/APK manifests, entropy anomalies, embedded secrets, and strings. [Topics: reverse-engineering, binary-triage, pe-analysis, elf-analysis, python, developer-tools]
 - [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) (`Python`): Windows sysadmin & security telemetry CLI monitoring services, autorun persistence, scheduled tasks, Event IDs 1102/4720, and temp hygiene. [Topics: windows-sysadmin, persistence-audit, telemetry, scheduled-tasks, python, developer-tools]
 - [web-scraping-lead-intel](https://github.com/abdelrahmanabuzed-onepice/web-scraping-lead-intel) (`Python`): SSRF-hardened Python web extraction, MX/SPF verification, link health auditing, JSON-LD SEO telemetry, and structured lead intelligence. [Topics: python, developer-tools, open-source]
+- [netsentinel-command](https://github.com/abdelrahmanabuzed-onepice/netsentinel-command) (`Python`): Dark Obsidian FastAPI network and security posture command center covering TCP probing, TLS inspection, SPF/DMARC/CAA, and `[REDACTED-IP]` scrubbing.
+- [localai-bench-studio](https://github.com/abdelrahmanabuzed-onepice/localai-bench-studio) (`Python`): Local AI benchmark studio measuring TTFT, token throughput, and Vulkan iGPU telemetry across Ollama and OpenAI-compatible endpoints.
+- [logpulse-forensics](https://github.com/abdelrahmanabuzed-onepice/logpulse-forensics) (`Python`): Zero-dependency streaming forensic log analyzer for Nginx, Syslog, Windows Events, and JSONL with burst triage and SARIF export.
+- [rproxy-sentinel](https://github.com/abdelrahmanabuzed-onepice/rproxy-sentinel) (`Python`): Zero-dependency asyncio TCP reverse proxy, health checker, 3-state circuit breaker, and Obsidian `/dashboard` telemetry HUD.
+- [qa-playwright-api-starter](https://github.com/abdelrahmanabuzed-onepice/qa-playwright-api-starter) (`Python`): FastAPI and SQLite WAL QA automation harness pairing httpx REST checks with Chromium Playwright desktop and mobile E2E testing.
+
+## Packaged Digital Toolkits (Payhip Storefront)
+- Storefront: https://payhip.com/abdelrahmanabouzed
+- Everyday Dev & Security Starter Kit ($0+ PWYW): https://payhip.com/b/1QCui
+- Python Automation Arsenal Pro Bundle ($29): https://payhip.com/b/jhDxv
+- DevSecOps & Website Security Audit Kit ($49): https://payhip.com/b/vaWjM
+- PCMan Cross-Platform Diagnostics & Telemetry Suite ($39): https://payhip.com/b/z3d4D
+
+## Direct Engineering & Audit Services
+- Website Defensive Security & TLS Audit ($15+): https://nafezly.com/service/115295
+- Python Automation & Excel/CSV/PDF Cleanup ($15+): https://nafezly.com/service/115368
+- FastAPI + SQLite WAL & Playwright QA ($50+): https://nafezly.com/service/115659
+- Server Log Forensics ($20+): https://nafezly.com/service/115660
+- Direct Contact: mailto:abdelrahman.abuzed@gmail.com
