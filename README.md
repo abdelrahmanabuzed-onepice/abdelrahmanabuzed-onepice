@@ -65,7 +65,7 @@ Automated opportunity radar (Nafezly, Kafiil, Mostaql, Wuzzuf, RemoteOK & WeWork
 
 Ready-to-deploy source bundles with buyer quickstarts, commercial licenses, and offline test suites are available via **[Payhip Storefront](https://payhip.com/abdelrahmanabouzed)** and **[Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/)**:
 
-- **[Everyday Dev & Security Starter Kit](https://payhip.com/b/1QCui)** (`$0+` PWYW) — 5 standalone Python 3.9+ security & CSV utilities + offline `pytest` suite.
+- **[Everyday Dev & Security Starter Kit](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools)** (`$0` Free Source • [Payhip Listing](https://payhip.com/b/1QCui)) — 5 standalone Python 3.9+ security & CSV utilities + offline `pytest` suite.
 - **[Python Automation Arsenal Pro Bundle](https://payhip.com/b/jhDxv)** (`$29`) — 30 offline-first Python automation scripts across Windows sysadmin, recon, PDF/CSV pipelines, and local AI benchmarking.
 - **[DevSecOps & Website Security Audit Kit](https://payhip.com/b/vaWjM)** (`$49`) — BugHunter AI v2.0 + NetSentinel Command FastAPI HUD + LogPulse Forensics workstation bundle.
 - **[PCMan Cross-Platform Diagnostics & Telemetry Suite](https://payhip.com/b/z3d4D)** (`$39`) — Full C# / `.NET 8` MVVM source across `PCMan` (Windows WPF-UI), `PCMan.Linux` (Avalonia UI 11), and `PCMan-v3`.
