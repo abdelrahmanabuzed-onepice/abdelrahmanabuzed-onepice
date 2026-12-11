@@ -21,7 +21,7 @@ I build deterministic CLI utilities, local FastAPI/SQLite WAL services, cross-pl
 
 ## Live GitHub Flagships
 
-### 🖥️ [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`v2.30.0`) & [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`v1.24.2`)
+### 🖥️ [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`v2.30.0`) & [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`v2.29.0`)
 Cross-platform **.NET 8** hardware telemetry, thermal/power profile control, memory optimization, startup persistence auditing, and host diagnostics command center (**WPF-UI** on Windows + **Avalonia UI 11** on Linux, alongside local/upcoming `PCMan-v3` core).
 - **Verified Suite:** `184` public xUnit tests (`134` `PCMan.Tests` + `50` `PCMan.Linux.Tests`, plus `32` local/pre-release tests in `PCMan-v3`), `0` build warnings/errors, automated GitHub Actions CI, and pre-built binaries on [PCMan Latest Release](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
 - **Capabilities:** Live CPU/GPU/RAM & thermal/fan telemetry (`LibreHardwareMonitorLib`/WMI on Windows; `/proc` & `hwmon` on Linux), RAM working-set trimming, power/governor profiles, cron/`LD_PRELOAD`/`LSASS RunAsPPL`/`RunOnce` persistence & hardening audits, IPv4/IPv6 + token/user redaction, and safe HTML/JSON/CSV/Markdown exports.
