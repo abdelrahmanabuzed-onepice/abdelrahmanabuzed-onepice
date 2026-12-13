@@ -1,5 +1,6 @@
 # Abdelrahman Abouzed
 
+[![Services Platform](https://img.shields.io/badge/Services_Platform-abouzed--services-10b981)](https://abouzed-services.wormedgpt.workers.dev/)
 [![Portfolio Hub](https://img.shields.io/badge/Portfolio-abdelrahmanabuzed--onepice.github.io-0ea5e9)](https://abdelrahmanabuzed-onepice.github.io/)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-@abdelrahmanabuzed--onepice-181717)](https://github.com/abdelrahmanabuzed-onepice)
 [![LinkedIn Profile](https://img.shields.io/badge/LinkedIn-Abdelrahman_Abouzed-0a66c2)](https://www.linkedin.com/in/abdelrahman-abouzed/)
@@ -7,7 +8,7 @@
 **Python Automation • Systems & Network Diagnostics • Security Tooling**
 
 Mansoura, Egypt • Cairo on-site roles require accommodation.  
-[Email Abdelrahman Abouzed](mailto:abdelrahman.abuzed@gmail.com) • [Abdelrahman Abouzed Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/) • [Abdelrahman Abouzed GitHub](https://github.com/abdelrahmanabuzed-onepice) • [Abdelrahman Abouzed LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
+[Direct Services Platform (AR/EN)](https://abouzed-services.wormedgpt.workers.dev/) • [Email Abdelrahman Abouzed](mailto:abdelrahman.abuzed@gmail.com) • [Abdelrahman Abouzed Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/) • [Abdelrahman Abouzed GitHub](https://github.com/abdelrahmanabuzed-onepice) • [Abdelrahman Abouzed LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
 
 ---
 
@@ -69,7 +70,7 @@ Ready-to-deploy source bundles with buyer quickstarts, commercial licenses, and 
 - **[Python Automation Arsenal Pro Bundle](https://payhip.com/b/jhDxv)** (`$29`) — 30 offline-first Python automation scripts across Windows sysadmin, recon, PDF/CSV pipelines, and local AI benchmarking.
 - **[DevSecOps & Website Security Audit Kit](https://payhip.com/b/vaWjM)** (`$49`) — BugHunter AI v2.0 + NetSentinel Command FastAPI HUD + LogPulse Forensics workstation bundle.
 - **[PCMan Cross-Platform Diagnostics & Telemetry Suite](https://payhip.com/b/z3d4D)** (`$39`) — Full C# / `.NET 8` MVVM source across `PCMan` (Windows WPF-UI), `PCMan.Linux` (Avalonia UI 11), and `PCMan-v3`.
-- **Direct Hiring & Audits:** [Website Security Audit](https://nafezly.com/service/115295) • [Direct Email](mailto:abdelrahman.abuzed@gmail.com)
+- **Direct Hiring & Audits:** [Direct Services Platform (AR/EN)](https://abouzed-services.wormedgpt.workers.dev/) • [Kafiil Services](https://kafiil.com/service/258332-%D9%81%D8%AD%D8%B5-%D8%A3%D9%85%D9%86%D9%8A-%D8%AF%D9%81%D8%A7%D8%B9%D9%8A-%D9%84%D9%85%D9%88%D9%82%D8%B9%D9%83-%D9%88%D8%AA%D9%82%D9%8A%D9%8A%D9%85-tls-%D9%88dns-%D9%88%D8%B1%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86) • [Nafezly Security Audit](https://nafezly.com/service/115295) • [Direct Email](mailto:abdelrahman.abuzed@gmail.com)
 
 ---
 
