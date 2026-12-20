@@ -5,6 +5,7 @@ All notable updates to the GitHub profile repository and repository metadata syn
 ## [2026-12-20] — Portfolio Audit Remediation & December 2026 Sync
 
 ### Fixed & Updated
+- **Open Arabic Engineering Book Spotlight**: Added visual spotlight, badge, and direct PDF link for *«البناء الهندسي: دليل لغات البرمجة وقواعد البيانات»* (`47` pages, `13` chapters, `18` vector SVGs) hosted at `https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf`, and added the PDF URL to `docs/indexnow_payload.json`.
 - **Single Source of Truth (`P1-3`)**: Removed stale duplicated `.github.io` files (`docs/index.html`, `docs/robots.txt`, `docs/sitemap.xml`, `docs/llms.txt`, `docs/og-cover.svg`) so `abdelrahmanabuzed-onepice.github.io` remains the canonical website source.
 - **Full 25-Repo Metadata Sync (`P1-3`)**: Updated `docs/apply_github_seo.ps1` to cover all **15 active** repositories (adding `abdelrahmanabuzed-onepice`, `abdelrahmanabuzed-onepice.github.io`, `netsentinel-command`, `localai-bench-studio`, `rproxy-sentinel`, `logpulse-forensics`, and `qa-playwright-api-starter`) plus all **10 archived/consolidated** repositories (`[Archived]` prefixes).
 - **Accurate OS & Framework Topics (`P1-3`)**: Removed inaccurate `avalonia`/`linux` topics from Windows-only `PCMan`, `wpf-ui`/`windows` from `PCMan.Linux`, `fastapi` from stdlib-only `local-ai-prompt-toolkit`, and `elf-analysis`/`apk-analysis` from PE-focused `reverse-engineering-triage`.

@@ -2,13 +2,14 @@
 
 [![Services Platform](https://img.shields.io/badge/Services_Platform-abouzed--services-10b981)](https://abouzed-services.wormedgpt.workers.dev/)
 [![Portfolio Hub](https://img.shields.io/badge/Portfolio-abdelrahmanabuzed--onepice.github.io-0ea5e9)](https://abdelrahmanabuzed-onepice.github.io/)
+[![Arabic Engineering Book PDF](https://img.shields.io/badge/Book_PDF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A_(47p)-f59e0b)](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-@abdelrahmanabuzed--onepice-181717)](https://github.com/abdelrahmanabuzed-onepice)
 [![LinkedIn Profile](https://img.shields.io/badge/LinkedIn-Abdelrahman_Abouzed-0a66c2)](https://www.linkedin.com/in/abdelrahman-abouzed/)
 
-**Python Automation • Systems & Network Diagnostics • Security Tooling**
+**C# / .NET 8 Desktop Systems • Python & Go Automation • SQLite WAL & Security Tooling**
 
 Mansoura, Egypt • Cairo on-site roles require accommodation.  
-[Direct Services Platform (AR/EN)](https://abouzed-services.wormedgpt.workers.dev/) • [Email Abdelrahman Abouzed](mailto:abdelrahman.abuzed@gmail.com) • [Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/) • [Live Mobile Demos (`/work/`)](https://abdelrahmanabuzed-onepice.github.io/work/) • [Interactive Inventory Demo (`/demos/stockroom/`)](https://abdelrahmanabuzed-onepice.github.io/demos/stockroom/) • [LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
+[Direct Services Platform (AR/EN)](https://abouzed-services.wormedgpt.workers.dev/) • [Email Abdelrahman Abouzed](mailto:abdelrahman.abuzed@gmail.com) • [Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/) • [Open Arabic Engineering Book (PDF)](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf) • [Live Mobile Demos (`/work/`)](https://abdelrahmanabuzed-onepice.github.io/work/) • [Interactive Inventory Demo (`/demos/stockroom/`)](https://abdelrahmanabuzed-onepice.github.io/demos/stockroom/) • [LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
 
 ---
 
@@ -16,7 +17,7 @@ Mansoura, Egypt • Cairo on-site roles require accommodation.
 
 I build deterministic CLI utilities, local FastAPI/SQLite WAL services, `.NET 8` desktop hardware telemetry apps (`PCMan` for Windows WPF-UI and `PCMan.Linux` for Linux Avalonia UI 11), and security/network diagnostic suites—grounded in explicit timeouts, fail-closed error handling, privacy redaction (`[REDACTED-IP]`), and reproducible local test suites (**1,019 verified automated tests** across **13 active maintained repositories**, alongside **10 archived/consolidated legacy suites** and **2 profile/hub repos** = **25 public repositories**).
 
-**بالعربية — عبدالرحمن أبوزيد:** مهندس أنظمة وأتمتة بلغة **Python** و**.NET 8** وتطوير أدوات **الأمن السيبراني الدفاعي**، فحص الشبكات وشهادات **TLS/DNS**، التحليل الجنائي الرقمي لنظام ويندوز (**DFIR**)، ومراقبة العتاد والأداء عبر **PCMan** (لويندوز بواجهة WPF-UI) و**PCMan.Linux** (للينكس بواجهة Avalonia UI 11).
+**بالعربية — عبدالرحمن أبوزيد:** مهندس أنظمة وأتمتة بلغة **C# / .NET 8** و**Python** و**Go** وقواعد البيانات (**SQL / SQLite WAL**)، وتطوير أدوات **الأمن السيبراني الدفاعي**، فحص الشبكات وشهادات **TLS/DNS**، التحليل الجنائي الرقمي لنظام ويندوز (**DFIR**)، ومراقبة العتاد والأداء عبر **PCMan** (لويندوز بواجهة WPF-UI) و**PCMan.Linux** (للينكس بواجهة Avalonia UI 11)، ومؤلف كتاب **[«البناء الهندسي: دليل لغات البرمجة وقواعد البيانات» (PDF مصوّر — 47 صفحة)](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf)**.
 
 ---
 
@@ -46,6 +47,15 @@ I build deterministic CLI utilities, local FastAPI/SQLite WAL services, `.NET 8`
 | **36** Pytest (Py 3.12) • Loud E2E checks, pagination &amp; redact-before-limit | **224** Pytest (Py 3.9 &amp; 3.12) • Opportunity radar &amp; scrubbed host paths |
 
 </details>
+
+---
+
+## Open Arabic Engineering Book — كتاب «البناء الهندسي» (47-Page Illustrated PDF)
+
+[![Al-Benaa Al-Handasi Arabic Engineering Book Cover & TOC](https://abdelrahmanabuzed-onepice.github.io/assets/screenshots/albenaa-book-banner.png)](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf)
+
+- **[تحميل كتاب «البناء الهندسي: دليل لغات البرمجة وقواعد البيانات» — Download Free 47-Page Illustrated PDF](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf)**
+- **Scope (`Edition 1.0` • 13 Chapters • 18 Vector SVG Diagrams • 22 Official References):** Written in plain, human-first Arabic (*حكاية من الواقع ← المعنى الصافي ← الكود الإنتاجي النظيف*) covering CPU/RAM (`Compiler` vs `JIT` vs `Interpreter`, `Stack` vs `Heap`), **`C` & Windows `PE64` binaries**, **Modern `C++20` (`RAII` & `unique_ptr`)**, **`.NET 8` & `C# 12` (`CLR`, `decimal`, `Lite` vs `Standalone`)**, **Desktop `MVVM` (`WPF-UI` & `Avalonia UI`)**, **Relational `SQL` & `SQLite WAL` (`ACID`, integer minor-unit money, append-only ledgers, anti-`SQLi`)**, **`Go` static local bridges**, **`Python 3.12` (`FastAPI`, `asyncio`, `Playwright`)**, **Modern Web (`TypeScript`, `Cloudflare Workers`, server-side `RBAC`)**, and **Fail-Closed Defensive Security (`AES-256-GCM`, `Argon2id`, `SHA-256` audit chains)**.
 
 ---
 
