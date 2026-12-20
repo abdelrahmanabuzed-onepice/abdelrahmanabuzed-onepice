@@ -8,57 +8,106 @@
 **Python Automation • Systems & Network Diagnostics • Security Tooling**
 
 Mansoura, Egypt • Cairo on-site roles require accommodation.  
-[Direct Services Platform (AR/EN)](https://abouzed-services.wormedgpt.workers.dev/) • [Email Abdelrahman Abouzed](mailto:abdelrahman.abuzed@gmail.com) • [Abdelrahman Abouzed Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/) • [Abdelrahman Abouzed GitHub](https://github.com/abdelrahmanabuzed-onepice) • [Abdelrahman Abouzed LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
+[Direct Services Platform (AR/EN)](https://abouzed-services.wormedgpt.workers.dev/) • [Email Abdelrahman Abouzed](mailto:abdelrahman.abuzed@gmail.com) • [Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/) • [Live Mobile Demos (`/work/`)](https://abdelrahmanabuzed-onepice.github.io/work/) • [Interactive Inventory Demo (`/demos/stockroom/`)](https://abdelrahmanabuzed-onepice.github.io/demos/stockroom/) • [LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
 
 ---
 
 ## Engineering Focus & Bilingual Summary (نبذة عربية)
 
-I build deterministic CLI utilities, local FastAPI/SQLite WAL services, cross-platform `.NET 8` desktop tools, and security/network diagnostic suites—grounded in explicit timeouts, structured errors, privacy redaction (`[REDACTED-IP]`), and reproducible local test suites.
+I build deterministic CLI utilities, local FastAPI/SQLite WAL services, `.NET 8` desktop hardware telemetry apps (`PCMan` for Windows WPF-UI and `PCMan.Linux` for Linux Avalonia UI 11), and security/network diagnostic suites—grounded in explicit timeouts, fail-closed error handling, privacy redaction (`[REDACTED-IP]`), and reproducible local test suites (**1,019 verified automated tests** across **13 active maintained repositories**, alongside **10 archived/consolidated legacy suites** and **2 profile/hub repos** = **25 public repositories**).
 
-**بالعربية — عبدالرحمن أبوزيد:** مهندس أنظمة وأتمتة بلغة **Python** و**.NET 8** وتطوير أدوات **الأمن السيبراني الدفاعي**، فحص الشبكات وشهادات **TLS/DNS**، التحليل الجنائي الرقمي لنظام ويندوز (**DFIR**)، ومراقبة العتاد والأداء عبر **PCMan** لأنظمة Windows وLinux.
-
----
-
-## Live GitHub Flagships
-
-### 🖥️ [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`v2.30.0`) & [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`v1.24.2`)
-Cross-platform **.NET 8** hardware telemetry, thermal/power profile control, memory optimization, startup persistence auditing, and host diagnostics command center (**WPF-UI** on Windows + **Avalonia UI 11** on Linux, alongside local/upcoming `PCMan-v3` core).
-- **Verified Suite:** `184` public xUnit tests (`134` `PCMan.Tests` + `50` `PCMan.Linux.Tests`, plus `32` local/pre-release tests in `PCMan-v3`), `0` build warnings/errors, automated GitHub Actions CI, and pre-built binaries on [PCMan Latest Release](https://github.com/abdelrahmanabuzed-onepice/PCMan/releases/latest).
-- **Capabilities:** Live CPU/GPU/RAM & thermal/fan telemetry (`LibreHardwareMonitorLib`/WMI on Windows; `/proc` & `hwmon` on Linux), RAM working-set trimming, power/governor profiles, cron/`LD_PRELOAD`/`LSASS RunAsPPL`/`RunOnce` persistence & hardening audits, IPv4/IPv6 + token/user redaction, and safe HTML/JSON/CSV/Markdown exports.
-
-### 🛡️ [BugHunter AI](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai)
-Desktop and CLI (`v2.0 --target`) reconnaissance, Defensive Security Posture Audit, Smart Multi-Context XSS Engine, and vulnerability triage workstation built with **Python**, **CustomTkinter GUI**, **SQLite3**, and configurable **Ollama**, **Gemini**, and **OpenAI** analysis routes.
-- **Verified Suite:** `108/108` Pytest (Python `3.11`) + GitHub Actions CI.
-- **Capabilities:** Multi-phase target probing (DNS, WHOIS, security headers, CORS, Defensive Security Posture Audit incl. SPF CIDR/`ptr`/DMARC `sp=none` & `EXP-`/`ADH-` TLS cipher checks, template-literal/comment/event XSS & CSP bypass grading), CISA KEV / OWASP CWE mapping, NVD CVE correlation, and standalone HTML/Markdown/JSON audit reports. Local AI triage requires an active Ollama endpoint and model; external recon/cloud AI routes are optional.
-
-### ⚙️ [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations)
-Automated opportunity radar (Nafezly, Kafiil, Mostaql, Wuzzuf, RemoteOK & WeWorkRemotely, plus namespaced RSS/Atom feeds) with DNS-rebinding/redirect SSRF guards, token/user/IP redaction (`_TOKEN_PREFIX_RE`), CSP/COOP-hardened local hub, LSASS RunAsPPL, WDigest & Defender signature-age/operational posture advisories, and scheduled workflow digests (`r1-radar --dry-run`).
-- **Verified Suite:** `220` Pytest unit/E2E tests.
-
-### 🌐 [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) & ⚡ [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit)
-- **network-intel-suite (`38` Pytest, `-W error` & `cp1252`):** TCP/SMTP/MTA banner probing, STARTTLS/weak-cipher & verified TLS expiry inspection, local-IP-safe multi-DNSBL reputation scans & RFC 5782/7208/7489 SPF-CIDR checks, ASN/ISP intelligence, strict IPv4/IPv6/secret/user/exception redaction, and Markdown export.
-- **windows-forensics-toolkit (`37` Pytest, `-W error` & `cp1252`):** Lightweight Windows host triage—nested `-EncodedCommand` & LOLBin/Defender-tamper/persistence command inspection (incl. LSASS credential-dump, PUAProtection/CredentialGuard & Event 5004/1118/1119/4648/4699 triage), LSASS PPL & WDigest hardening checks, user/token/URL-secret/IPv4/IPv6 defanging, and `--markdown` IR export.
-
-### 📦 [100-python-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/100-python-automation-arsenal) (`42` Pytest), [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) (`44` Pytest) & 10 Modular PEP 621 Toolkits
-25 public repositories in total (including this [abdelrahmanabuzed-onepice](https://github.com/abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice) profile hub and the [abdelrahmanabuzed-onepice.github.io](https://github.com/abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice.github.io) site), pairing standalone utilities (`everyday-dev-tools`), the consolidated `100-python-automation-arsenal` (incl. SSRF-guarded SEO/@graph auditor), the 5 live flagship web/proxy/forensics systems below, and 10 installable PEP 621 Python packages (`384` total Pytest across all 10 packages):
-- [network-protocol-auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor) (`netprotocol-cli`, `44` Pytest) • [blue-team-defense-toolkit](https://github.com/abdelrahmanabuzed-onepice/blue-team-defense-toolkit) (`blueteam-cli`, `36` Pytest) • [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) (`sysadmin-cli`, `39` Pytest)
-- [recon-osint-arsenal](https://github.com/abdelrahmanabuzed-onepice/recon-osint-arsenal) (`recon-cli`, `40` Pytest) • [reverse-engineering-triage](https://github.com/abdelrahmanabuzed-onepice/reverse-engineering-triage) (`40` Pytest) • [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) (`pdf-tools-cli`, `38` Pytest)
-- [data-pipeline-automation](https://github.com/abdelrahmanabuzed-onepice/data-pipeline-automation) (`39` Pytest) • [developer-velocity-suite](https://github.com/abdelrahmanabuzed-onepice/developer-velocity-suite) (`37` Pytest) • [local-ai-prompt-toolkit](https://github.com/abdelrahmanabuzed-onepice/local-ai-prompt-toolkit) (`35` Pytest) • [web-scraping-lead-intel](https://github.com/abdelrahmanabuzed-onepice/web-scraping-lead-intel) (`36` Pytest)
+**بالعربية — عبدالرحمن أبوزيد:** مهندس أنظمة وأتمتة بلغة **Python** و**.NET 8** وتطوير أدوات **الأمن السيبراني الدفاعي**، فحص الشبكات وشهادات **TLS/DNS**، التحليل الجنائي الرقمي لنظام ويندوز (**DFIR**)، ومراقبة العتاد والأداء عبر **PCMan** (لويندوز بواجهة WPF-UI) و**PCMan.Linux** (للينكس بواجهة Avalonia UI 11).
 
 ---
 
-## Live Flagship Systems *(FastAPI HUDs, Reverse Proxy, Log Forensics & QA)*
+## Flagship Visual Spotlight
 
-> All 5 systems below are live public GitHub repositories verified with offline/loopback Pytest and Playwright Chromium suites.
+| [PCMan (`v2.31.0`, Windows WPF-UI)](https://github.com/abdelrahmanabuzed-onepice/PCMan) | [NetSentinel Command (FastAPI Obsidian HUD)](https://github.com/abdelrahmanabuzed-onepice/netsentinel-command) |
+| :---: | :---: |
+| [![PCMan Windows Cryo Command Center Dashboard](https://raw.githubusercontent.com/abdelrahmanabuzed-onepice/PCMan/main/docs/screenshots/dashboard.png)](https://github.com/abdelrahmanabuzed-onepice/PCMan) | [![NetSentinel Command Obsidian Network Diagnostics HUD](https://raw.githubusercontent.com/abdelrahmanabuzed-onepice/netsentinel-command/main/docs/screenshots/hud_desktop.png)](https://github.com/abdelrahmanabuzed-onepice/netsentinel-command) |
+| **167** xUnit tests (`0` warnings/errors) • `Standalone` & `Lite` `win-x64` EXEs | **84** Pytest (Py 3.12) • Pinned SSRF/redirect guards & loopback `serve` |
 
-| System | Verified Suite | Architecture & Scope |
+| [LocalAI Bench Studio (Ollama / llama.cpp HUD)](https://github.com/abdelrahmanabuzed-onepice/localai-bench-studio) | [BugHunter AI (`v2.1.0` Posture Auditor)](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai) |
+| :---: | :---: |
+| [![LocalAI Bench Studio Obsidian Benchmark HUD](https://raw.githubusercontent.com/abdelrahmanabuzed-onepice/localai-bench-studio/main/docs/screenshots/hud_desktop.png)](https://github.com/abdelrahmanabuzed-onepice/localai-bench-studio) | [![BugHunter AI Defensive Security Assessment Report](https://raw.githubusercontent.com/abdelrahmanabuzed-onepice/bughunter-ai/main/docs/screenshots/security_report.png)](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai) |
+| **48** Pytest (Py 3.12) • Wheel-bundled UI & loopback CSRF checks | **114** Pytest (Py 3.12) • Query-safe GET XSS prover & NVD/CISA KEV |
+
+<details>
+<summary><strong>More Verified UI Screenshots (RProxy Sentinel, LogPulse Forensics, QA Tracker &amp; Daily Automations Hub)</strong></summary>
+
+| [RProxy Sentinel (AsyncIO TCP Proxy)](https://github.com/abdelrahmanabuzed-onepice/rproxy-sentinel) | [LogPulse Forensics (DFIR Log Report)](https://github.com/abdelrahmanabuzed-onepice/logpulse-forensics) |
+| :---: | :---: |
+| [![RProxy Sentinel Obsidian Telemetry HUD](https://raw.githubusercontent.com/abdelrahmanabuzed-onepice/rproxy-sentinel/main/docs/screenshots/dashboard.png)](https://github.com/abdelrahmanabuzed-onepice/rproxy-sentinel) | [![LogPulse Forensics Obsidian DFIR Report](https://raw.githubusercontent.com/abdelrahmanabuzed-onepice/logpulse-forensics/main/docs/screenshots/report_hud.png)](https://github.com/abdelrahmanabuzed-onepice/logpulse-forensics) |
+| **52** Pytest (Py 3.12) • IOCP split-framing & circuit breaker fix | **69** Pytest (Py 3.12) • `O(N^2)` ReDoS fix & strict secret/IPv6 redaction |
+
+| [QA Playwright &amp; API Starter](https://github.com/abdelrahmanabuzed-onepice/qa-playwright-api-starter) | [Daily Automations Hub](https://github.com/abdelrahmanabuzed-onepice/daily-automations) |
+| :---: | :---: |
+| [![QA Playwright API Starter Bug Tracker HUD](https://raw.githubusercontent.com/abdelrahmanabuzed-onepice/qa-playwright-api-starter/main/docs/screenshots/tracker_desktop.png)](https://github.com/abdelrahmanabuzed-onepice/qa-playwright-api-starter) | [![Daily Automations Dark-Slate Opportunity Hub](https://raw.githubusercontent.com/abdelrahmanabuzed-onepice/daily-automations/main/docs/screenshots/daily_hub.png)](https://github.com/abdelrahmanabuzed-onepice/daily-automations) |
+| **36** Pytest (Py 3.12) • Loud E2E checks, pagination &amp; redact-before-limit | **224** Pytest (Py 3.9 &amp; 3.12) • Opportunity radar &amp; scrubbed host paths |
+
+</details>
+
+---
+
+## Live Interactive Web Demos (GitHub Pages)
+
+- **[Raseed (`رصيد`) Interactive Inventory &amp; Reorder Calculator (`/demos/stockroom/`)](https://abdelrahmanabuzed-onepice.github.io/demos/stockroom/)** — Arabic RTL client-side B2B sales, profit margin, coverage-horizon reorder planner, and UTF-8 BOM CSV purchase-order export.
+- **[Arabic Mobile Storefronts &amp; WhatsApp Ordering Showcase (`/work/`)](https://abdelrahmanabuzed-onepice.github.io/work/)** — Live mobile-first storefront previews (`زاد الخير` and `نيمورا`) backed by real WebP captures and Cloudflare Workers.
+- **[Canonical Portfolio Hub &amp; JSON-LD Directory](https://abdelrahmanabuzed-onepice.github.io/)** — Full structured showcase (`llms.txt`, `sitemap.xml`, and `SoftwareSourceCode` schema).
+
+---
+
+## Portfolio Update & What Was Fixed (v2.31.0 / Dec 2026)
+
+Every active flagship repository underwent an independent security, cross-platform, and packaging audit in December 2026:
+- **`PCMan` (`v2.31.0`, Windows-only `.NET 8` WPF-UI):** Fixed NTFS junction/reparse traversal in cleaners (while preserving OneDrive cloud-folder exports), implemented automatic AC/DC `powercfg` processor baseline capture & restore, replaced stub AV checks with real `SecurityCenter2.productState` inspection, eliminated guessed sensor attribution, and verified **`167` xUnit tests (`0` warnings/errors)** with `PCMan_v2.31.0_Standalone_win-x64.exe` and `PCMan_v2.31.0_Lite_win-x64.exe` release builds.
+- **`PCMan.Linux` (`v2.31.0`, Linux `.NET 8` Avalonia UI 11):** Fixed Trash folder deletion in cooling mode, wired `SecurityChecks`/`DnsBenchmarks`, enabled `IncludeNativeLibrariesForSelfExtract` single-file bundling, and verified **`52` xUnit tests (`0` warnings/errors)**.
+- **`netsentinel-command` &amp; `localai-bench-studio`:** Packaged templates/static assets inside wheels, enforced pinned SSRF/redirect guards and loopback-only defaults/CSRF checks, and surfaced honest CLI failures (**`84`** and **`48`** Pytest on Python 3.12).
+- **`rproxy-sentinel` &amp; `logpulse-forensics`:** Fixed Windows IOCP split framing + relay completion circuit-breaker accounting (**`52`** Pytest), fixed `O(N^2)` ReDoS, bundled wheel templates, and hardened PEM/`AWS_SECRET_ACCESS_KEY`/OAuth/`Cookie:`/8-hextet IPv6 redaction (**`69`** Pytest).
+- **`qa-playwright-api-starter` &amp; `bughunter-ai` (`v2.1.0`):** Made Playwright E2E failures loud, added pagination UI + redact-before-limit (**`36`** Pytest), and upgraded `bughunter-ai` with a query-safe GET XSS prover, NVD/CISA KEV correlator, and fail-closed `UNREACHABLE` posture grading instead of fake Grade A (**`114`** Pytest).
+- **`daily-automations` &amp; Active CLI Suites (`v1.1.0`–`v1.3.0`):** Fixed hyphenated clone root + scrubbed host paths in `daily-automations` (**`224`** Pytest on Py 3.9 &amp; 3.12), decoupled Security/System/PowerShell `4104` event queries returning `PARTIAL` instead of dropping Event `7045` in `windows-forensics-toolkit` (`v1.1.0`, **`43`** Pytest), failed loudly on missing `dnspython`/DNS timeouts in `network-intel-suite` (`v1.3.0`, **`43`** Pytest), scoped `reverse-engineering-triage` (`v1.1.0`, **`45`** Pytest) strictly to PE headers + prefix magic signatures with Authenticode-aware entropy and Capstone x64 disassembly, and preserved bookmarks/AcroForms in AES-256 encryption + full-document XMP/trigger scrubbing in `pdf-document-utilities` (`v1.1.0`, **`42`** Pytest on Py 3.11 &amp; 3.9).
+- **Legacy Consolidation:** Consolidated **10** older script packs with explicit deprecation banners and replacement links before archiving on GitHub.
+
+---
+
+## Active Maintained Repositories (13 Systems + 2 Profile/Hub Repos)
+
+| Repository | Stack &amp; Scope | Verified Suite | Key Hardening (Dec 2026) |
+|---|---|---|---|
+| [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) (`v2.31.0`) | C# `.NET 8` **WPF-UI** (Windows-only) | `167` xUnit (`0` warnings/errors) | NTFS junction-safe cleaners, AC/DC processor restore, `SecurityCenter2` check, honest sensors; `Standalone` &amp; `Lite` `win-x64` EXEs |
+| [PCMan.Linux](https://github.com/abdelrahmanabuzed-onepice/PCMan.Linux) (`v2.31.0`) | C# `.NET 8` **Avalonia UI 11** (Linux) | `52` xUnit (`0` warnings/errors) | Cooling-mode Trash fix, bound `SecurityChecks`/`DnsBenchmarks`, `IncludeNativeLibrariesForSelfExtract` single-file |
+| [netsentinel-command](https://github.com/abdelrahmanabuzed-onepice/netsentinel-command) | Python FastAPI + SQLite WAL Obsidian HUD | `84` Pytest (Py 3.12) | Pinned SSRF/redirect guards, loopback `serve` default, wheel-bundled templates/static |
+| [localai-bench-studio](https://github.com/abdelrahmanabuzed-onepice/localai-bench-studio) | Python FastAPI + `httpx` + SQLite WAL | `48` Pytest (Py 3.12) | Wheel-bundled UI, loopback CSRF checks, honest CLI failures across Ollama &amp; llama.cpp/OpenAI |
+| [rproxy-sentinel](https://github.com/abdelrahmanabuzed-onepice/rproxy-sentinel) | Zero-dep Python `asyncio` TCP reverse proxy | `52` Pytest (Py 3.12) | Windows IOCP split framing fix, relay completion breaker accounting, Obsidian `/dashboard` HUD |
+| [logpulse-forensics](https://github.com/abdelrahmanabuzed-onepice/logpulse-forensics) | Zero-dep streaming DFIR log analyzer | `69` Pytest (Py 3.12) | Wheel-bundled templates, `O(N^2)` ReDoS fix, PEM/`AWS_SECRET_ACCESS_KEY`/OAuth/`Cookie:`/8-hextet IPv6 redaction |
+| [qa-playwright-api-starter](https://github.com/abdelrahmanabuzed-onepice/qa-playwright-api-starter) | FastAPI + SQLite WAL + Playwright E2E | `36` Pytest (Py 3.12) | Loud Playwright E2E checks, pagination UI, redact-before-limit exports |
+| [bughunter-ai](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai) (`v2.1.0`) | CustomTkinter &amp; CLI web posture auditor | `114` Pytest (Py 3.12) | Query-safe GET XSS prover, NVD/CISA KEV correlator, fail-closed `UNREACHABLE` instead of fake Grade A |
+| [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations) | Zero-dep Python opportunity radar &amp; pulse | `224` Pytest (Py 3.9 &amp; 3.12) | Fixed hyphenated clone root, scrubbed host paths, SSRF-guarded feeds &amp; CSP local hub |
+| [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit) (`v1.1.0`) | Standalone Windows DFIR CLI | `43` Pytest (Py 3.9 &amp; 3.12) | Decoupled Security/System/PowerShell `4104` logs returning `PARTIAL` instead of dropping Event `7045` |
+| [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) (`v1.3.0`) | TCP/SMTP/STARTTLS, DNSBL &amp; SPF/DMARC CLI | `43` Pytest (Py 3.9 &amp; 3.12) | RFC 5782-safe DNSBL; fails loudly on missing `dnspython`/DNS timeouts instead of fake Grade F |
+| [reverse-engineering-triage](https://github.com/abdelrahmanabuzed-onepice/reverse-engineering-triage) (`v1.1.0`) | Offline Windows PE static binary triage | `45` Pytest (Py 3.9 &amp; 3.12) | PE headers + prefix magic signatures ONLY (no ELF/APK parsing), Authenticode-aware entropy, Capstone x64 &amp; vectorized XOR |
+| [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) (`v1.1.0`) | Offline PDF engineering &amp; forensics suite | `42` Pytest (Py 3.11 &amp; 3.9) | Bookmark/AcroForm-preserving AES-256 encryption, full-document XMP/trigger scrubbing |
+
+Plus the 2 active showcase repositories: [abdelrahmanabuzed-onepice](https://github.com/abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice) (GitHub profile with automated claim verifier) and [abdelrahmanabuzed-onepice.github.io](https://github.com/abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice.github.io) (Portfolio Hub &amp; interactive demos).
+
+---
+
+## Archived & Consolidated Legacy Repositories (10 Repos)
+
+All **10** legacy utility collections below carry deprecation banners and pre-archive safety fixes, pointing directly to their active replacements:
+
+| Archived Repository | Truthful Scope | Consolidated Into |
 |---|---|---|
-| [netsentinel-command](https://github.com/abdelrahmanabuzed-onepice/netsentinel-command) | `83/83` Pytest (loopback, mocked offline & live Playwright Chromium E2E up to `320px`) | FastAPI + SQLite WAL network & security auditor: `Full Sweep` HUD tab, concurrent TCP port scanning (`2.5s` default port timeout), RTT jitter, DNS/SPF-CIDR/DMARC `sp=none`/CAA/MTA-STS, TLS cert, `EXP-`/`ADH-` weak cipher & AV/proxy interception inspection, HTTP header grading (`A+`–`F`), CORS/weak-TLS warnings, shared SSRF/DNS-rebinding guards, and `[REDACTED-IP]` / `auth=` scrubbing. |
-| [localai-bench-studio](https://github.com/abdelrahmanabuzed-onepice/localai-bench-studio) | `47/47` Pytest (local `127.0.0.1` Ollama/OpenAI mock servers, live uvicorn & Playwright Chromium E2E across `375x812` & `1280x800`) | FastAPI + `httpx` + SQLite WAL benchmark HUD measuring reasoning-aware TTFT, P50/P95 total latency, prompt prefill tok/s, Vulkan iGPU telemetry, Arabic tokens/sec across local Ollama and OpenAI-compatible `llama-server` endpoints with SSE keepalive/memory/stream guards, DNS-rebinding/IMDS SSRF guards, CSP headers, BOM CSV, and redacted comparison exports. |
-| [logpulse-forensics](https://github.com/abdelrahmanabuzed-onepice/logpulse-forensics) | `68/68` Pytest (incl. Chromium `report.html` DOM check) | Zero-dependency Python stdlib streaming analyzer for Nginx/Apache, Syslog/journalctl, Windows Event CSV, and JSONL logs with sliding-window burst/auth-spike/SQLi/LOLBin/AMSI/Defender triage, unclipped critical signal counts, decoded `-EncodedCommand` timelines, and secret/user + public IPv4/IPv6 `[REDACTED-IP]` scrubbing. |
-| [rproxy-sentinel](https://github.com/abdelrahmanabuzed-onepice/rproxy-sentinel) | `51/51` Pytest | Zero-dependency Python `asyncio` TCP reverse proxy and load balancer (`round_robin` / `least_connections`) with active TCP health probes, `max_connections` backpressure guard, 3-state circuit breaker (`CLOSED` → `OPEN` → `HALF_OPEN`), sliding-window relay error & `/health` emergency-mode tracking, preflight port-collision checks, SSRF/redirect-guarded telemetry CLI, Obsidian `/dashboard` HUD, and `127.0.0.1` Prometheus telemetry. |
-| [qa-playwright-api-starter](https://github.com/abdelrahmanabuzed-onepice/qa-playwright-api-starter) | `34/34` Pytest (`httpx` API + Chromium E2E) | Self-contained QA harness pairing a FastAPI + SQLite WAL bug tracker with `httpx` REST integration checks, headless Chromium E2E (desktop + `390x844` mobile), severity filter + export-sync UI, namespaced JUnit XML import, `read_safe_text_file` TOCTOU template hardening, CSP/CORP headers, BOM CSV/Markdown/SARIF/JSON exports, and `reports/report.html` output. |
+| [100-python-automation-arsenal](https://github.com/abdelrahmanabuzed-onepice/100-python-automation-arsenal) | `20` legacy Python scripts (`arsenal.py` + 2 per category) | [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit) &amp; [netsentinel-command](https://github.com/abdelrahmanabuzed-onepice/netsentinel-command) |
+| [everyday-dev-tools](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools) | `10` standalone Python stdlib CLI scripts (`main_menu.py`) | [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) &amp; [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit) |
+| [local-ai-prompt-toolkit](https://github.com/abdelrahmanabuzed-onepice/local-ai-prompt-toolkit) | `10`-tool pure-stdlib LLM prompt CLI (`localai-cli`) | [localai-bench-studio](https://github.com/abdelrahmanabuzed-onepice/localai-bench-studio) |
+| [network-protocol-auditor](https://github.com/abdelrahmanabuzed-onepice/network-protocol-auditor) | `10`-tool network diagnostics CLI (`netprotocol-cli`) | [netsentinel-command](https://github.com/abdelrahmanabuzed-onepice/netsentinel-command) &amp; [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) |
+| [blue-team-defense-toolkit](https://github.com/abdelrahmanabuzed-onepice/blue-team-defense-toolkit) | `10`-tool stdlib blue-team CLI (built-in regex/byte scanner) | [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit) &amp; [logpulse-forensics](https://github.com/abdelrahmanabuzed-onepice/logpulse-forensics) |
+| [recon-osint-arsenal](https://github.com/abdelrahmanabuzed-onepice/recon-osint-arsenal) | `10`-tool pure-stdlib OSINT CLI (`recon-cli`) | [netsentinel-command](https://github.com/abdelrahmanabuzed-onepice/netsentinel-command) &amp; [bughunter-ai](https://github.com/abdelrahmanabuzed-onepice/bughunter-ai) |
+| [sysadmin-telemetry-toolkit](https://github.com/abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit) | `10`-tool Windows stdlib telemetry CLI (`sysadmin-cli`) | [PCMan](https://github.com/abdelrahmanabuzed-onepice/PCMan) &amp; [windows-forensics-toolkit](https://github.com/abdelrahmanabuzed-onepice/windows-forensics-toolkit) |
+| [developer-velocity-suite](https://github.com/abdelrahmanabuzed-onepice/developer-velocity-suite) | `10`-tool pure-stdlib developer workflow CLI (`devvelocity-cli`) | [daily-automations](https://github.com/abdelrahmanabuzed-onepice/daily-automations) |
+| [data-pipeline-automation](https://github.com/abdelrahmanabuzed-onepice/data-pipeline-automation) | `10`-tool offline CSV/TSV/JSON/SQLite CLI pack | Legacy archive |
+| [web-scraping-lead-intel](https://github.com/abdelrahmanabuzed-onepice/web-scraping-lead-intel) | `10`-tool Python web extraction &amp; SEO audit CLI pack | Legacy archive |
 
 ---
 
@@ -66,16 +115,16 @@ Automated opportunity radar (Nafezly, Kafiil, Mostaql, Wuzzuf, RemoteOK & WeWork
 
 Ready-to-deploy source bundles with buyer quickstarts, commercial licenses, and offline test suites are available via **[Payhip Storefront](https://payhip.com/abdelrahmanabouzed)** and **[Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/)**:
 
-- **[Everyday Dev & Security Starter Kit](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools)** (`$0` Free Source • [Payhip Listing](https://payhip.com/b/1QCui)) — 5 standalone Python 3.9+ security & CSV utilities + offline `pytest` suite.
-- **[Python Automation Arsenal Pro Bundle](https://payhip.com/b/jhDxv)** (`$29`) — 30 offline-first Python automation scripts across Windows sysadmin, recon, PDF/CSV pipelines, and local AI benchmarking.
-- **[DevSecOps & Website Security Audit Kit](https://payhip.com/b/vaWjM)** (`$49`) — BugHunter AI v2.0 + NetSentinel Command FastAPI HUD + LogPulse Forensics workstation bundle.
-- **[PCMan Cross-Platform Diagnostics & Telemetry Suite](https://payhip.com/b/z3d4D)** (`$39`) — Full C# / `.NET 8` MVVM source across `PCMan` (Windows WPF-UI), `PCMan.Linux` (Avalonia UI 11), and `PCMan-v3`.
-- **Direct Hiring & Audits:** [Direct Services Platform (AR/EN)](https://abouzed-services.wormedgpt.workers.dev/) • [Kafiil Services](https://kafiil.com/service/258332-%D9%81%D8%AD%D8%B5-%D8%A3%D9%85%D9%86%D9%8A-%D8%AF%D9%81%D8%A7%D8%B9%D9%8A-%D9%84%D9%85%D9%88%D9%82%D8%B9%D9%83-%D9%88%D8%AA%D9%82%D9%8A%D9%8A%D9%85-tls-%D9%88dns-%D9%88%D8%B1%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86) • [Nafezly Security Audit](https://nafezly.com/service/115295) • [Direct Email](mailto:abdelrahman.abuzed@gmail.com)
+- **[Everyday Dev &amp; Security Starter Kit](https://github.com/abdelrahmanabuzed-onepice/everyday-dev-tools)** (`$0` Free Source • [Payhip Listing](https://payhip.com/b/1QCui)) — **10** standalone Python 3.9+ security &amp; sysadmin CLI scripts + offline `pytest` suite (archived source pack).
+- **[Python Automation Arsenal Pro Bundle](https://payhip.com/b/jhDxv)** (`$29`) — **30** offline-first Python automation scripts across Windows sysadmin, DNS/SMTP recon, PDF/CSV pipelines, and local AI utilities.
+- **[DevSecOps &amp; Website Security Audit Kit](https://payhip.com/b/vaWjM)** (`$49`) — `BugHunter AI v2.1.0` + `NetSentinel Command` FastAPI HUD + `LogPulse Forensics` workstation bundle.
+- **[PCMan Cross-Platform Diagnostics &amp; Telemetry Suite](https://payhip.com/b/z3d4D)** (`$39`) — Full C# / `.NET 8` MVVM source across `PCMan` (`v2.31.0`, Windows WPF-UI) and `PCMan.Linux` (`v2.31.0`, Linux Avalonia UI 11).
+- **Direct Hiring &amp; Audits:** [Direct Services Platform (AR/EN)](https://abouzed-services.wormedgpt.workers.dev/) • [FastAPI + SQLite WAL &amp; Playwright QA (`$35+`)](https://nafezly.com/service/115659) • [Kafiil Defensive Audit](https://kafiil.com/service/258332-%D9%81%D8%AD%D8%B5-%D8%A3%D9%85%D9%86%D9%8A-%D8%AF%D9%81%D8%A7%D8%B9%D9%8A-%D9%84%D9%85%D9%88%D9%82%D8%B9%D9%83-%D9%88%D8%AA%D9%82%D9%8A%D9%8A%D9%85-tls-%D9%88dns-%D9%88%D8%B1%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86) • [Nafezly Security Audit (`$15+`)](https://nafezly.com/service/115295) • [Direct Email](mailto:abdelrahman.abuzed@gmail.com)
 
 ---
 
 ## Verification & Engineering Discipline
 
-- **Bound to Localhost & Explicit Timeouts:** Local dashboards/telemetry bind to `127.0.0.1` by default; socket and HTTP probes enforce explicit timeouts and cleanup.
-- **SQLite Concurrency & Redaction:** Services use `PRAGMA journal_mode=WAL` with explicit busy timeouts and redact secrets, URL userinfo, and public IPv4/IPv6 literals as `[REDACTED-IP]`.
-- **Scope Honesty:** Automated tests verify behavior under local fixtures, loopback servers, and mocked routes; they do not imply external production SLA guarantees without live deployment testing.
+- **Bound to Localhost &amp; Explicit Timeouts:** Local dashboards/telemetry bind to `127.0.0.1` by default; socket and HTTP probes enforce explicit timeouts and cleanup.
+- **SQLite Concurrency &amp; Redaction:** Services use `PRAGMA journal_mode=WAL` with explicit busy timeouts and redact secrets, URL userinfo, and public IPv4/IPv6 literals as `[REDACTED-IP]`.
+- **Automated Profile Consistency Check:** Run `py -3.12 scripts/verify_profile.py` (and GitHub Actions workflow `.github/workflows/verify-profile.yml`) to verify zero stale claims, PowerShell AST validity on `docs/apply_github_seo.ps1`, valid JSON in `docs/indexnow_payload.json`, and removal of duplicated `.github.io` mirrors.

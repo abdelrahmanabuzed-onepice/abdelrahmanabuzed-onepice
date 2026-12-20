@@ -1,19 +1,134 @@
-# Run after `gh auth login` to sync descriptions, homepages, and GitHub topics across your repos.
-gh repo edit abdelrahmanabuzed-onepice/100-python-automation-arsenal --description "Offline-first Python automation, SSRF-guarded SEO/@graph auditing, and Windows DFIR developer productivity tools." --homepage "https://abdelrahmanabuzed-onepice.github.io/#100-python-automation-arsenal" --add-topic "windows-forensics" --add-topic "incident-response" --add-topic "dfir" --add-topic "ioc-defanger" --add-topic "lolbins" --add-topic "powershell-audit" --add-topic "osint" --add-topic "certificate-transparency" --add-topic "security-headers" --add-topic "python"
-gh repo edit abdelrahmanabuzed-onepice/bughunter-ai --description "BugHunter AI v2.0: defensive security posture auditor, Multi-Context XSS engine, CISA KEV/NVD CVE correlator, and report workstation." --homepage "https://abdelrahmanabuzed-onepice.github.io/#bughunter-ai" --add-topic "security-audit" --add-topic "defensive-security" --add-topic "cti" --add-topic "cve-correlation" --add-topic "python" --add-topic "customtkinter" --add-topic "osint" --add-topic "certificate-transparency" --add-topic "security-headers" --add-topic "recon"
-gh repo edit abdelrahmanabuzed-onepice/daily-automations --description "Python 3.9+ stdlib-first suite featuring job-opportunity radar, host security checks, token/IP redaction, and safe CSP local dashboards." --homepage "https://abdelrahmanabuzed-onepice.github.io/#daily-automations" --add-topic "python-automation" --add-topic "cli-tools" --add-topic "productivity" --add-topic "workflow-automation" --add-topic "python" --add-topic "developer-tools" --add-topic "open-source"
-gh repo edit abdelrahmanabuzed-onepice/everyday-dev-tools --description "Curated suite of 10 zero-dependency Python CLI utilities solving daily Windows sysadmin, automation, and defensive security workflows." --homepage "https://abdelrahmanabuzed-onepice.github.io/#everyday-dev-tools" --add-topic "windows-sysadmin" --add-topic "persistence-audit" --add-topic "telemetry" --add-topic "scheduled-tasks" --add-topic "python" --add-topic "python-automation" --add-topic "cli-tools" --add-topic "productivity" --add-topic "workflow-automation"
-gh repo edit abdelrahmanabuzed-onepice/network-intel-suite --description "Lightweight Python network diagnostic suite for DNSBL reputation scans, SMTP/MTA banner probing, TLS verification, and ASN intelligence." --homepage "https://abdelrahmanabuzed-onepice.github.io/#network-intel-suite" --add-topic "dnsbl" --add-topic "smtp" --add-topic "asn-lookup" --add-topic "banner-grabbing" --add-topic "network-security" --add-topic "python" --add-topic "python-automation" --add-topic "cli-tools" --add-topic "productivity" --add-topic "workflow-automation"
-gh repo edit abdelrahmanabuzed-onepice/PCMan --description "PCMan Cryo Pro: .NET 8 cross-platform hardware telemetry, thermal/power profiles, startup auditing, and Windows diagnostics command center." --homepage "https://abdelrahmanabuzed-onepice.github.io/#pcman" --add-topic "dotnet" --add-topic "wpf-ui" --add-topic "avalonia" --add-topic "hardware-monitor" --add-topic "system-telemetry" --add-topic "windows" --add-topic "linux" --add-topic "dotnet-8" --add-topic "csharp"
-gh repo edit abdelrahmanabuzed-onepice/PCMan.Linux --description "PCMan.Linux: .NET 8 + Avalonia UI 11 Linux hardware telemetry, power governors, LD_PRELOAD auditing, Steam launcher, and journalctl viewer." --homepage "https://abdelrahmanabuzed-onepice.github.io/#pcman-linux" --add-topic "dotnet" --add-topic "wpf-ui" --add-topic "avalonia" --add-topic "hardware-monitor" --add-topic "system-telemetry" --add-topic "windows" --add-topic "linux" --add-topic "dotnet-8" --add-topic "csharp"
-gh repo edit abdelrahmanabuzed-onepice/windows-forensics-toolkit --description "Standalone Windows DFIR and incident response toolkit inspecting encoded PowerShell, LOLBins, shadow-copy tampering, and Event 4625 logs." --homepage "https://abdelrahmanabuzed-onepice.github.io/#windows-forensics-toolkit" --add-topic "windows-forensics" --add-topic "incident-response" --add-topic "dfir" --add-topic "ioc-defanger" --add-topic "lolbins" --add-topic "powershell-audit" --add-topic "python" --add-topic "developer-tools"
-gh repo edit abdelrahmanabuzed-onepice/blue-team-defense-toolkit --description "Modular blue-team Python suite for phishing defanging, YARA/LSASS threat triage, SHA-256 hash baselines, firewall audit, and USB forensics." --homepage "https://abdelrahmanabuzed-onepice.github.io/#blue-team-defense-toolkit" --add-topic "windows-forensics" --add-topic "incident-response" --add-topic "dfir" --add-topic "ioc-defanger" --add-topic "lolbins" --add-topic "powershell-audit" --add-topic "blue-team" --add-topic "defensive-security" --add-topic "firewall-audit" --add-topic "phishing-defense"
-gh repo edit abdelrahmanabuzed-onepice/data-pipeline-automation --description "Modular Python suite for formula-safe tabular cleaning, cross-format serialization, strict JSON schema validation, and SQLite/DB ingestion." --homepage "https://abdelrahmanabuzed-onepice.github.io/#data-pipeline-automation" --add-topic "python-automation" --add-topic "cli-tools" --add-topic "productivity" --add-topic "workflow-automation" --add-topic "python" --add-topic "developer-tools" --add-topic "open-source"
-gh repo edit abdelrahmanabuzed-onepice/developer-velocity-suite --description "Engineering productivity toolkit automating release notes, repository health telemetry, code governance, and developer workflow acceleration." --homepage "https://abdelrahmanabuzed-onepice.github.io/#developer-velocity-suite" --add-topic "python-automation" --add-topic "cli-tools" --add-topic "productivity" --add-topic "workflow-automation" --add-topic "python" --add-topic "developer-tools" --add-topic "open-source"
-gh repo edit abdelrahmanabuzed-onepice/local-ai-prompt-toolkit --description "Local LLM benchmarking (Ollama/Vulkan iGPU), prompt vault templating, jailbreak filtering, SSRF guards, and RAG preprocessing in Python." --homepage "https://abdelrahmanabuzed-onepice.github.io/#local-ai-prompt-toolkit" --add-topic "ollama" --add-topic "llm-benchmark" --add-topic "vulkan" --add-topic "fastapi" --add-topic "local-ai" --add-topic "python" --add-topic "developer-tools" --add-topic "open-source"
-gh repo edit abdelrahmanabuzed-onepice/network-protocol-auditor --description "Python network protocol & SLA auditor for SMTP/SPF/DMARC/DKIM, DNSBL, HTTP latency/TLS interception, SOCKS5 tunnels, and PCAP forensics." --homepage "https://abdelrahmanabuzed-onepice.github.io/#network-protocol-auditor" --add-topic "python" --add-topic "smtp" --add-topic "tls" --add-topic "dnsbl" --add-topic "developer-tools" --add-topic "open-source"
-gh repo edit abdelrahmanabuzed-onepice/pdf-document-utilities --description "Offline stream-oriented Python PDF suite for merging/splitting, EXIF/metadata scrubbing, table extraction, and AES/PDF hardening." --homepage "https://abdelrahmanabuzed-onepice.github.io/#pdf-document-utilities" --add-topic "python" --add-topic "pdf" --add-topic "exif" --add-topic "developer-tools" --add-topic "open-source"
-gh repo edit abdelrahmanabuzed-onepice/recon-osint-arsenal --description "Defensive Python OSINT & attack-surface suite for SSRF-safe HTTP header grading, TLS CT/SAN audit, RDAP/ASN lookup, and CVE correlation." --homepage "https://abdelrahmanabuzed-onepice.github.io/#recon-osint-arsenal" --add-topic "osint" --add-topic "certificate-transparency" --add-topic "security-headers" --add-topic "python" --add-topic "recon" --add-topic "developer-tools" --add-topic "open-source"
-gh repo edit abdelrahmanabuzed-onepice/reverse-engineering-triage --description "Static binary triage and reverse engineering suite analyzing PE/ELF/APK manifests, entropy anomalies, embedded secrets, and strings." --homepage "https://abdelrahmanabuzed-onepice.github.io/#reverse-engineering-triage" --add-topic "reverse-engineering" --add-topic "binary-triage" --add-topic "pe-analysis" --add-topic "elf-analysis" --add-topic "python" --add-topic "developer-tools" --add-topic "open-source"
-gh repo edit abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit --description "Windows sysadmin & security telemetry CLI monitoring services, autorun persistence, scheduled tasks, Event IDs 1102/4720, and temp hygiene." --homepage "https://abdelrahmanabuzed-onepice.github.io/#sysadmin-telemetry-toolkit" --add-topic "windows-sysadmin" --add-topic "persistence-audit" --add-topic "telemetry" --add-topic "scheduled-tasks" --add-topic "python" --add-topic "developer-tools" --add-topic "open-source"
-gh repo edit abdelrahmanabuzed-onepice/web-scraping-lead-intel --description "SSRF-hardened Python web extraction, MX/SPF verification, link health auditing, JSON-LD SEO telemetry, and structured lead intelligence." --homepage "https://abdelrahmanabuzed-onepice.github.io/#web-scraping-lead-intel" --add-topic "python" --add-topic "seo" --add-topic "json-ld" --add-topic "developer-tools" --add-topic "open-source"
+# Run after `gh auth login` to sync descriptions, homepages, and GitHub topics across all 25 repositories (15 active + 10 archived).
+$ErrorActionPreference = "Stop"
+
+# --- Active Profile & Portfolio Hub (2 Repositories) ---
+gh repo edit abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice `
+  --description "GitHub engineering profile for Abdelrahman Abouzed: deterministic Python CLIs, FastAPI/SQLite WAL HUDs, .NET 8 telemetry, and DFIR tooling." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/" `
+  --add-topic "python" --add-topic "dotnet-8" --add-topic "cybersecurity" --add-topic "dfir" --add-topic "fastapi" --add-topic "network-diagnostics" --add-topic "automation" --add-topic "open-source"
+
+gh repo edit abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice.github.io `
+  --description "Canonical portfolio hub, live Arabic RTL mobile storefronts (/work/), and interactive Raseed inventory demo (/demos/stockroom/) with JSON-LD." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/" `
+  --add-topic "portfolio" --add-topic "github-pages" --add-topic "json-ld" --add-topic "technical-seo" --add-topic "html5" --add-topic "arabic-rtl" --add-topic "cybersecurity" --add-topic "python"
+
+# --- Active Maintained Systems (13 Repositories) ---
+gh repo edit abdelrahmanabuzed-onepice/PCMan `
+  --description "PCMan Cryo Pro (v2.31.0): Windows-only .NET 8 WPF-UI hardware telemetry, AC/DC processor baseline restore, NTFS-safe cleaners, and SecurityCenter2 audit." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#pcman" `
+  --remove-topic "avalonia" --remove-topic "linux" `
+  --add-topic "dotnet" --add-topic "dotnet-8" --add-topic "csharp" --add-topic "wpf-ui" --add-topic "windows" --add-topic "hardware-monitor" --add-topic "system-telemetry" --add-topic "thermal-control"
+
+gh repo edit abdelrahmanabuzed-onepice/PCMan.Linux `
+  --description "PCMan.Linux (v2.31.0): Linux .NET 8 + Avalonia UI 11 hardware telemetry, power governors, LD_PRELOAD auditing, Steam launcher, and journalctl viewer." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#pcman-linux" `
+  --remove-topic "wpf-ui" --remove-topic "windows" `
+  --add-topic "dotnet" --add-topic "dotnet-8" --add-topic "csharp" --add-topic "avalonia" --add-topic "linux" --add-topic "hardware-monitor" --add-topic "system-telemetry" --add-topic "journalctl"
+
+gh repo edit abdelrahmanabuzed-onepice/netsentinel-command `
+  --description "Obsidian & Gold FastAPI + SQLite WAL network/DNS/TLS/HTTP command center with pinned SSRF/redirect guards, loopback serve default, and [REDACTED-IP] scrubbing." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#netsentinel-command" `
+  --add-topic "network-diagnostics" --add-topic "tls-audit" --add-topic "dns-security" --add-topic "fastapi" --add-topic "sqlite-wal" --add-topic "playwright" --add-topic "security-headers" --add-topic "ssrf-protection" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/localai-bench-studio `
+  --description "FastAPI + httpx + SQLite WAL local Ollama and llama.cpp/OpenAI benchmark studio with TTFT, tok/s, Vulkan iGPU telemetry, and loopback CSRF checks." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#localai-bench-studio" `
+  --add-topic "ollama" --add-topic "llama-cpp" --add-topic "llm-benchmark" --add-topic "fastapi" --add-topic "sqlite-wal" --add-topic "playwright" --add-topic "vulkan" --add-topic "local-ai" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/rproxy-sentinel `
+  --description "Zero-dependency asyncio TCP reverse proxy, load balancer, 3-state circuit breaker, and Obsidian /dashboard telemetry HUD with IOCP framing resilience." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#rproxy-sentinel" `
+  --add-topic "reverse-proxy" --add-topic "load-balancer" --add-topic "circuit-breaker" --add-topic "asyncio" --add-topic "prometheus" --add-topic "telemetry" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/logpulse-forensics `
+  --description "Zero-dependency streaming log DFIR analyzer for Nginx/Apache, Syslog, Windows Event CSV, and JSONL with ReDoS-safe bursts, SARIF export, and redaction." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#logpulse-forensics" `
+  --add-topic "log-analysis" --add-topic "dfir" --add-topic "incident-response" --add-topic "sarif" --add-topic "syslog" --add-topic "redaction" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/qa-playwright-api-starter `
+  --description "FastAPI + SQLite WAL bug tracker and Playwright Chromium E2E + httpx QA starter with pagination UI, JUnit XML import, and redact-before-limit exports." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#qa-playwright-api-starter" `
+  --add-topic "playwright" --add-topic "fastapi" --add-topic "pytest" --add-topic "httpx" --add-topic "sqlite-wal" --add-topic "qa-automation" --add-topic "e2e-testing" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/bughunter-ai `
+  --description "BugHunter AI v2.1.0: CustomTkinter & CLI web defensive posture auditor, query-safe GET XSS prover, NVD/CISA KEV correlator, and fail-closed UNREACHABLE grading." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#bughunter-ai" `
+  --add-topic "security-audit" --add-topic "defensive-security" --add-topic "cti" --add-topic "cve-correlation" --add-topic "cisa-kev" --add-topic "customtkinter" --add-topic "security-headers" --add-topic "ollama" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/daily-automations `
+  --description "Zero-dependency Python opportunity radar and daily technical pulse with DNS-rebinding SSRF guards, scrubbed host paths, and CSP-hardened HTML hub." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#daily-automations" `
+  --add-topic "python-automation" --add-topic "cli-tools" --add-topic "workflow-automation" --add-topic "ssrf-protection" --add-topic "developer-tools" --add-topic "python" --add-topic "open-source"
+
+gh repo edit abdelrahmanabuzed-onepice/windows-forensics-toolkit `
+  --description "Windows Forensics Toolkit v1.1.0: standalone Windows DFIR CLI auditing decoupled Security/System/PowerShell 4104 logs, LOLBins, and IOC defanging." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#windows-forensics-toolkit" `
+  --add-topic "windows-forensics" --add-topic "incident-response" --add-topic "dfir" --add-topic "ioc-defanger" --add-topic "lolbins" --add-topic "powershell-audit" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/network-intel-suite `
+  --description "Network Intelligence Suite v1.3.0: resilient TCP/SMTP/STARTTLS probing, RFC 5782-safe DNSBL scans, SPF/DMARC diagnostics, and strict redaction." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#network-intel-suite" `
+  --add-topic "dnsbl" --add-topic "smtp" --add-topic "starttls" --add-topic "spf-dmarc" --add-topic "asn-lookup" --add-topic "banner-grabbing" --add-topic "network-security" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/reverse-engineering-triage `
+  --description "Reverse Engineering Triage v1.1.0: offline Windows PE static binary triage, Authenticode-aware entropy, Capstone x64 disassembly, and XOR string hunter." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#reverse-engineering-triage" `
+  --remove-topic "elf-analysis" --remove-topic "apk-analysis" `
+  --add-topic "reverse-engineering" --add-topic "binary-triage" --add-topic "pe-analysis" --add-topic "capstone" --add-topic "x64-disassembly" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/pdf-document-utilities `
+  --description "PDF Document Utilities v1.1.0: offline stream-oriented PDF engineering and forensics suite with AES-256 encryption and XMP/trigger scrubbing." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#pdf-document-utilities" `
+  --add-topic "python" --add-topic "pdf" --add-topic "pdf-forensics" --add-topic "metadata-scrubbing" --add-topic "exif" --add-topic "developer-tools"
+
+# --- Archived & Consolidated Legacy Repositories (10 Repositories) ---
+gh repo edit abdelrahmanabuzed-onepice/100-python-automation-arsenal `
+  --description "[Archived] Consolidated 20 legacy Python automation scripts (replaced by windows-forensics-toolkit and netsentinel-command)." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#100-python-automation-arsenal" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "python" --add-topic "dfir"
+
+gh repo edit abdelrahmanabuzed-onepice/everyday-dev-tools `
+  --description "[Archived] Legacy collection of 10 standalone Python CLI scripts (consolidated into PCMan and windows-forensics-toolkit)." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#everyday-dev-tools" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "python" --add-topic "cli-tools"
+
+gh repo edit abdelrahmanabuzed-onepice/local-ai-prompt-toolkit `
+  --description "[Archived] Legacy 10-tool pure-stdlib Python LLM prompt CLI (replaced by localai-bench-studio)." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#local-ai-prompt-toolkit" `
+  --remove-topic "fastapi" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "ollama" --add-topic "local-ai" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/network-protocol-auditor `
+  --description "[Archived] Legacy 10-tool Python network diagnostics CLI (consolidated into netsentinel-command and network-intel-suite)." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#network-protocol-auditor" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "smtp" --add-topic "tls" --add-topic "dnsbl" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/blue-team-defense-toolkit `
+  --description "[Archived] Legacy 10-tool pure-stdlib Python blue-team CLI (consolidated into windows-forensics-toolkit and logpulse-forensics)." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#blue-team-defense-toolkit" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "blue-team" --add-topic "defensive-security" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/recon-osint-arsenal `
+  --description "[Archived] Legacy 10-tool pure-stdlib Python OSINT CLI (consolidated into netsentinel-command and bughunter-ai)." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#recon-osint-arsenal" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "osint" --add-topic "security-headers" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/sysadmin-telemetry-toolkit `
+  --description "[Archived] Legacy 10-tool Windows pure-stdlib Python CLI (consolidated into PCMan and windows-forensics-toolkit)." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#sysadmin-telemetry-toolkit" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "windows-sysadmin" --add-topic "telemetry" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/developer-velocity-suite `
+  --description "[Archived] Legacy 10-tool pure-stdlib Python developer workflow CLI (consolidated into daily-automations)." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#developer-velocity-suite" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "cli-tools" --add-topic "productivity" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/data-pipeline-automation `
+  --description "[Archived] Legacy 10-tool offline Python CSV/JSON/SQLite CLI pack." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#data-pipeline-automation" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "python-automation" --add-topic "cli-tools" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/web-scraping-lead-intel `
+  --description "[Archived] Legacy 10-tool Python web extraction and SEO audit CLI pack." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#web-scraping-lead-intel" `
+  --add-topic "archived" --add-topic "consolidated" --add-topic "seo" --add-topic "json-ld" --add-topic "python"

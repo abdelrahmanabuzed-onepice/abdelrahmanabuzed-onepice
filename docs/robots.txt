@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://abdelrahmanabuzed-onepice.github.io/sitemap.xml
