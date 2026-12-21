@@ -2,7 +2,7 @@
 
 [![Services Platform](https://img.shields.io/badge/Services_Platform-abouzed--services-10b981)](https://abouzed-services.wormedgpt.workers.dev/)
 [![Portfolio Hub](https://img.shields.io/badge/Portfolio-abdelrahmanabuzed--onepice.github.io-0ea5e9)](https://abdelrahmanabuzed-onepice.github.io/)
-[![Arabic Engineering Book PDF](https://img.shields.io/badge/Book_PDF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A_(47p)-f59e0b)](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf)
+[![Arabic Engineering Book PDF](https://img.shields.io/badge/Engineering_Book-47p_Arabic_PDF-d97706)](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-@abdelrahmanabuzed--onepice-181717)](https://github.com/abdelrahmanabuzed-onepice)
 [![LinkedIn Profile](https://img.shields.io/badge/LinkedIn-Abdelrahman_Abouzed-0a66c2)](https://www.linkedin.com/in/abdelrahman-abouzed/)
 

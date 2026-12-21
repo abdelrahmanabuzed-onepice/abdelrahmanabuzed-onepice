@@ -28,6 +28,7 @@ FORBIDDEN_PATTERNS = (
     r"\b5 standalone\b",
     r"\$50\+",
     r"-W error",
+    r"img\.shields\.io/badge/[^\s)]*%(?:D8|D9)",
 )
 
 EXPECTED_ACTIVE_COUNTS = {
