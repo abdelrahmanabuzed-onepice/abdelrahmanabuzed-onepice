@@ -1,4 +1,4 @@
-# Run after `gh auth login` to sync descriptions, homepages, and GitHub topics across all 25 repositories (15 active + 10 archived).
+# Run after `gh auth login` to sync descriptions, homepages, and GitHub topics across all 26 repositories (16 active + 10 archived).
 $ErrorActionPreference = "Stop"
 
 # --- Active Profile & Portfolio Hub (2 Repositories) ---
@@ -12,7 +12,7 @@ gh repo edit abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice.github.io `
   --homepage "https://abdelrahmanabuzed-onepice.github.io/" `
   --add-topic "portfolio" --add-topic "github-pages" --add-topic "json-ld" --add-topic "technical-seo" --add-topic "html5" --add-topic "arabic-rtl" --add-topic "cybersecurity" --add-topic "python"
 
-# --- Active Maintained Systems (13 Repositories) ---
+# --- Active Maintained Systems (14 Repositories) ---
 gh repo edit abdelrahmanabuzed-onepice/PCMan `
   --description "PCMan Cryo Pro (v2.31.0): Windows-only .NET 8 WPF-UI hardware telemetry, AC/DC processor baseline restore, NTFS-safe cleaners, and SecurityCenter2 audit." `
   --homepage "https://abdelrahmanabuzed-onepice.github.io/#pcman" `
@@ -51,9 +51,14 @@ gh repo edit abdelrahmanabuzed-onepice/qa-playwright-api-starter `
   --add-topic "playwright" --add-topic "fastapi" --add-topic "pytest" --add-topic "httpx" --add-topic "sqlite-wal" --add-topic "qa-automation" --add-topic "e2e-testing" --add-topic "python"
 
 gh repo edit abdelrahmanabuzed-onepice/bughunter-ai `
-  --description "BugHunter AI v2.1.0: CustomTkinter & CLI web defensive posture auditor, query-safe GET XSS prover, NVD/CISA KEV correlator, and fail-closed UNREACHABLE grading." `
+  --description "BugHunter AI v2.2.0: CustomTkinter & CLI web posture auditor, 129-scenario catalog, scope-to-Burp planner, Cloudflare origin/takeover recon & NVD/CISA KEV." `
   --homepage "https://abdelrahmanabuzed-onepice.github.io/#bughunter-ai" `
   --add-topic "security-audit" --add-topic "defensive-security" --add-topic "cti" --add-topic "cve-correlation" --add-topic "cisa-kev" --add-topic "customtkinter" --add-topic "security-headers" --add-topic "ollama" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/ai-roundtable-cf `
+  --description "Cloudflare Workers + Durable Objects SQLite + D1 multi-agent roundtable, Remote MCP server, signed Manus/Slack/Telegram webhooks, and local bridge CLI." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#ai-roundtable-cf" `
+  --add-topic "cloudflare-workers" --add-topic "durable-objects" --add-topic "d1" --add-topic "mcp" --add-topic "typescript" --add-topic "multi-agent" --add-topic "python"
 
 gh repo edit abdelrahmanabuzed-onepice/daily-automations `
   --description "Zero-dependency Python opportunity radar and daily technical pulse with DNS-rebinding SSRF guards, scrubbed host paths, and CSP-hardened HTML hub." `

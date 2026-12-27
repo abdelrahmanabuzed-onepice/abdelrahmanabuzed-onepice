@@ -39,8 +39,9 @@ EXPECTED_ACTIVE_COUNTS = {
     "rproxy-sentinel": "`52` Pytest",
     "logpulse-forensics": "`69` Pytest",
     "qa-playwright-api-starter": "`36` Pytest",
-    "bughunter-ai": "`114` Pytest",
-    "daily-automations": "`224` Pytest",
+    "bughunter-ai": "`133` Pytest",
+    "daily-automations": "`226` Pytest",
+    "ai-roundtable-cf": "`80` Vitest + `13` Pytest",
     "windows-forensics-toolkit": "`43` Pytest",
     "network-intel-suite": "`43` Pytest",
     "reverse-engineering-triage": "`45` Pytest",
@@ -165,8 +166,8 @@ def check_apply_seo_ps1(errors: list[str]) -> None:
         if m:
             blocks[m.group(1)] = m.group(2)
 
-    if len(blocks) != 25:
-        errors.append(f"apply_github_seo.ps1 expected 25 gh repo edit commands, found {len(blocks)}")
+    if len(blocks) != 26:
+        errors.append(f"apply_github_seo.ps1 expected 26 gh repo edit commands, found {len(blocks)}")
 
     for repo in ALL_25_REPOS:
         if repo not in blocks:
@@ -224,7 +225,7 @@ def main() -> int:
 
     print(
         "PASS: abdelrahmanabuzed-onepice verified "
-        f"(13 active + 10 archived + 2 hub/profile = 25 repos, 0 stale mirrors, valid PS1 AST & IndexNow JSON)."
+        f"(14 active + 10 archived + 2 hub/profile = 26 repos, 0 stale mirrors, valid PS1 AST & IndexNow JSON)."
     )
     return 0
 
