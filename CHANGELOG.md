@@ -2,6 +2,11 @@
 
 All notable updates to the GitHub profile repository and repository metadata sync scripts are documented here.
 
+## [2026-12-28] — Anime Tray Companion (`Kuro` v1.0.0) Publication & 27-Repo Sync
+
+### Added & Updated
+- **15 Active Systems (`27` Public Repos) & `1,149` Verified Tests**: Added `anime-tray-companion` (`v1.0.0`, `16` Pytest across Python 3.9–3.12) across `README.md`, `docs/apply_github_seo.ps1`, and `scripts/verify_profile.py`.
+
 ## [2026-12-27] — BugHunter AI v2.2.0, Daily Automations v1.0.2 & AI Roundtable CF Sync
 
 ### Updated

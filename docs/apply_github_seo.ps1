@@ -1,4 +1,4 @@
-# Run after `gh auth login` to sync descriptions, homepages, and GitHub topics across all 26 repositories (16 active + 10 archived).
+# Run after `gh auth login` to sync descriptions, homepages, and GitHub topics across all 27 repositories (17 active + 10 archived).
 $ErrorActionPreference = "Stop"
 
 # --- Active Profile & Portfolio Hub (2 Repositories) ---
@@ -12,7 +12,7 @@ gh repo edit abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice.github.io `
   --homepage "https://abdelrahmanabuzed-onepice.github.io/" `
   --add-topic "portfolio" --add-topic "github-pages" --add-topic "json-ld" --add-topic "technical-seo" --add-topic "html5" --add-topic "arabic-rtl" --add-topic "cybersecurity" --add-topic "python"
 
-# --- Active Maintained Systems (14 Repositories) ---
+# --- Active Maintained Systems (15 Repositories) ---
 gh repo edit abdelrahmanabuzed-onepice/PCMan `
   --description "PCMan Cryo Pro (v2.31.0): Windows-only .NET 8 WPF-UI hardware telemetry, AC/DC processor baseline restore, NTFS-safe cleaners, and SecurityCenter2 audit." `
   --homepage "https://abdelrahmanabuzed-onepice.github.io/#pcman" `
@@ -59,6 +59,11 @@ gh repo edit abdelrahmanabuzed-onepice/ai-roundtable-cf `
   --description "Cloudflare Workers + Durable Objects SQLite + D1 multi-agent roundtable, Remote MCP server, signed Manus/Slack/Telegram webhooks, and local bridge CLI." `
   --homepage "https://abdelrahmanabuzed-onepice.github.io/#ai-roundtable-cf" `
   --add-topic "cloudflare-workers" --add-topic "durable-objects" --add-topic "d1" --add-topic "mcp" --add-topic "typescript" --add-topic "multi-agent" --add-topic "python"
+
+gh repo edit abdelrahmanabuzed-onepice/anime-tray-companion `
+  --description "PyQt5 desktop developer companion with QLocalServer IPC, scrubbed host telemetry monitor, focus mode, and local SQLite/JSONL AI agent task bridge." `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/#anime-tray-companion" `
+  --add-topic "python" --add-topic "pyqt5" --add-topic "desktop-companion" --add-topic "developer-tools" --add-topic "telemetry" --add-topic "sqlite-wal" --add-topic "ai-agents"
 
 gh repo edit abdelrahmanabuzed-onepice/daily-automations `
   --description "Zero-dependency Python opportunity radar and daily technical pulse with DNS-rebinding SSRF guards, scrubbed host paths, and CSP-hardened HTML hub." `
