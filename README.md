@@ -1,15 +1,15 @@
 # Abdelrahman Abouzed
 
-[![Services Platform](https://img.shields.io/badge/Services_Platform-abouzed--services-10b981)](https://abouzed-services.wormedgpt.workers.dev/)
+[![Digital Store](https://img.shields.io/badge/Gumroad-Digital_Kits_%26_Book-ff90e8?logo=gumroad&logoColor=black)](https://abuzed17.gumroad.com)
 [![Portfolio Hub](https://img.shields.io/badge/Portfolio-abdelrahmanabuzed--onepice.github.io-0ea5e9)](https://abdelrahmanabuzed-onepice.github.io/)
-[![Arabic Engineering Book PDF](https://img.shields.io/badge/Engineering_Book-47p_Arabic_PDF-d97706)](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf)
+[![Arabic Engineering Book PDF](https://img.shields.io/badge/Engineering_Book-47p_Arabic_PDF-d97706)](https://abuzed17.gumroad.com/l/albenaa-alhandasi-arabic-software-databases-book)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-@abdelrahmanabuzed--onepice-181717)](https://github.com/abdelrahmanabuzed-onepice)
 [![LinkedIn Profile](https://img.shields.io/badge/LinkedIn-Abdelrahman_Abouzed-0a66c2)](https://www.linkedin.com/in/abdelrahman-abouzed/)
 
 **C# / .NET 8 Desktop Systems • Python & Go Automation • SQLite WAL & Security Tooling**
 
 Mansoura, Egypt • Cairo on-site roles require accommodation.  
-[Direct Services Platform (AR/EN)](https://abouzed-services.wormedgpt.workers.dev/) • [Email Abdelrahman Abouzed](mailto:abdelrahman.abuzed@gmail.com) • [Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/) • [Open Arabic Engineering Book (PDF)](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf) • [Live Mobile Demos (`/work/`)](https://abdelrahmanabuzed-onepice.github.io/work/) • [Interactive Inventory Demo (`/demos/stockroom/`)](https://abdelrahmanabuzed-onepice.github.io/demos/stockroom/) • [LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
+[Digital Store (Gumroad)](https://abuzed17.gumroad.com) • [Email Abdelrahman Abouzed](mailto:abdelrahman.abuzed@gmail.com) • [Portfolio Hub](https://abdelrahmanabuzed-onepice.github.io/) • [Free Arabic Engineering Book ($0+)](https://abuzed17.gumroad.com/l/albenaa-alhandasi-arabic-software-databases-book) • [Live Mobile Demos (`/work/`)](https://abdelrahmanabuzed-onepice.github.io/work/) • [Interactive Inventory Demo (`/demos/stockroom/`)](https://abdelrahmanabuzed-onepice.github.io/demos/stockroom/) • [LinkedIn](https://www.linkedin.com/in/abdelrahman-abouzed/)
 
 ---
 
