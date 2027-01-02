@@ -1,4 +1,4 @@
-# Run after `gh auth login` to sync descriptions, homepages, and GitHub topics across all 27 repositories (17 active + 10 archived).
+# Run after `gh auth login` to sync descriptions, homepages, and GitHub topics across all 30 repositories (18 active + 10 archived + 2 hub/profile).
 $ErrorActionPreference = "Stop"
 
 # --- Active Profile & Portfolio Hub (2 Repositories) ---
@@ -90,6 +90,21 @@ gh repo edit abdelrahmanabuzed-onepice/pdf-document-utilities `
   --description "PDF Document Utilities v1.1.0: offline stream-oriented PDF engineering and forensics suite with AES-256 encryption and XMP/trigger scrubbing." `
   --homepage "https://abdelrahmanabuzed-onepice.github.io/#pdf-document-utilities" `
   --add-topic "python" --add-topic "pdf" --add-topic "pdf-forensics" --add-topic "metadata-scrubbing" --add-topic "exif" --add-topic "developer-tools"
+
+gh repo edit abdelrahmanabuzed-onepice/mcp-shield `
+  --description "Zero-dependency Go security scanner, cryptographic rug-pull lockfile verifier & live JSON-RPC 2.0 firewall for MCP servers" `
+  --homepage "https://payhip.com/abdelrahmanabouzed" `
+  --add-topic "mcp" --add-topic "model-context-protocol" --add-topic "ai-security" --add-topic "sarif" --add-topic "security-scanner" --add-topic "golang"
+
+gh repo edit abdelrahmanabuzed-onepice/arabpos-bridge `
+  --description "Pure-Go Arabic 58mm/80mm ESC/POS thermal rasterizer & MENA offline E-Tax bridge (Saudi ZATCA Phase 2 + Egypt ETA e-Receipt)" `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/work/" `
+  --add-topic "zatca" --add-topic "escpos" --add-topic "thermal-printer" --add-topic "arabic" --add-topic "pos" --add-topic "golang"
+
+gh repo edit abdelrahmanabuzed-onepice/fatorasnap `
+  --description "100% offline Arabic+English supplier invoice OCR, integer-piastre accounting auditor & ERP exporter" `
+  --homepage "https://abdelrahmanabuzed-onepice.github.io/work/" `
+  --add-topic "arabic-ocr" --add-topic "invoice-ocr" --add-topic "fastapi" --add-topic "accounting-automation" --add-topic "python" --add-topic "pdf-extraction"
 
 # --- Archived & Consolidated Legacy Repositories (10 Repositories) ---
 gh repo edit abdelrahmanabuzed-onepice/100-python-automation-arsenal `

@@ -47,6 +47,9 @@ EXPECTED_ACTIVE_COUNTS = {
     "network-intel-suite": "`43` Pytest",
     "reverse-engineering-triage": "`45` Pytest",
     "pdf-document-utilities": "`42` Pytest",
+    "mcp-shield": "`41` Go",
+    "arabpos-bridge": "`38` Go",
+    "fatorasnap": "`44` Pytest",
 }
 
 EXPECTED_ARCHIVED_REPOS = (
@@ -167,8 +170,8 @@ def check_apply_seo_ps1(errors: list[str]) -> None:
         if m:
             blocks[m.group(1)] = m.group(2)
 
-    if len(blocks) != 27:
-        errors.append(f"apply_github_seo.ps1 expected 27 gh repo edit commands, found {len(blocks)}")
+    if len(blocks) != 30:
+        errors.append(f"apply_github_seo.ps1 expected 30 gh repo edit commands, found {len(blocks)}")
 
     for repo in ALL_25_REPOS:
         if repo not in blocks:
@@ -226,7 +229,7 @@ def main() -> int:
 
     print(
         "PASS: abdelrahmanabuzed-onepice verified "
-        f"(15 active + 10 archived + 2 hub/profile = 27 repos, 0 stale mirrors, valid PS1 AST & IndexNow JSON)."
+        f"(18 active + 10 archived + 2 hub/profile = 30 repos, 0 stale mirrors, valid PS1 AST & IndexNow JSON)."
     )
     return 0
 

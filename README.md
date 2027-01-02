@@ -15,7 +15,7 @@ Mansoura, Egypt • Cairo on-site roles require accommodation.
 
 ## Engineering Focus & Bilingual Summary (نبذة عربية)
 
-I build deterministic CLI utilities, local FastAPI/SQLite WAL services, `.NET 8` desktop hardware telemetry apps (`PCMan` for Windows WPF-UI and `PCMan.Linux` for Linux Avalonia UI 11), PyQt5 desktop companions (`anime-tray-companion`), Cloudflare Workers/Durable Objects multi-agent systems, and security/network diagnostic suites—grounded in explicit timeouts, fail-closed error handling, privacy redaction (`[REDACTED-IP]`), and reproducible local test suites (**1,149 verified automated tests** across **15 active maintained repositories**, alongside **10 archived/consolidated legacy suites** and **2 profile/hub repos** = **27 public repositories**).
+I build deterministic CLI utilities, local FastAPI/SQLite WAL services, `.NET 8` desktop hardware telemetry apps (`PCMan` for Windows WPF-UI and `PCMan.Linux` for Linux Avalonia UI 11), `Go` security firewalls & offline E-Tax bridges (`mcp-shield` & `arabpos-bridge`), Arabic invoice OCR auditors (`fatorasnap`), PyQt5 desktop companions (`anime-tray-companion`), Cloudflare Workers/Durable Objects multi-agent systems, and security/network diagnostic suites—grounded in explicit timeouts, fail-closed error handling, privacy redaction (`[REDACTED-IP]`), and reproducible local test suites (**1,272 verified automated tests** across **18 active maintained repositories**, alongside **10 archived/consolidated legacy suites** and **2 profile/hub repos** = **30 public repositories**).
 
 **بالعربية — عبدالرحمن أبوزيد:** مهندس أنظمة وأتمتة بلغة **C# / .NET 8** و**Python** و**Go** وقواعد البيانات (**SQL / SQLite WAL**)، وتطوير أدوات **الأمن السيبراني الدفاعي**، فحص الشبكات وشهادات **TLS/DNS**، التحليل الجنائي الرقمي لنظام ويندوز (**DFIR**)، ومراقبة العتاد والأداء عبر **PCMan** (لويندوز بواجهة WPF-UI) و**PCMan.Linux** (للينكس بواجهة Avalonia UI 11)، ومؤلف كتاب **[«البناء الهندسي: دليل لغات البرمجة وقواعد البيانات» (PDF مصوّر — 47 صفحة)](https://abdelrahmanabuzed-onepice.github.io/books/AlBenaa_AlHandasi_Languages_And_Databases_Book_AR.pdf)**.
 
@@ -80,7 +80,7 @@ Every active flagship repository underwent an independent security, cross-platfo
 
 ---
 
-## Active Maintained Repositories (15 Systems + 2 Profile/Hub Repos)
+## Active Maintained Repositories (18 Systems + 2 Profile/Hub Repos)
 
 | Repository | Stack &amp; Scope | Verified Suite | Key Hardening (Dec 2026) |
 |---|---|---|---|
@@ -99,6 +99,9 @@ Every active flagship repository underwent an independent security, cross-platfo
 | [network-intel-suite](https://github.com/abdelrahmanabuzed-onepice/network-intel-suite) (`v1.3.0`) | TCP/SMTP/STARTTLS, DNSBL &amp; SPF/DMARC CLI | `43` Pytest (Py 3.9 &amp; 3.12) | RFC 5782-safe DNSBL; fails loudly on missing `dnspython`/DNS timeouts instead of fake Grade F |
 | [reverse-engineering-triage](https://github.com/abdelrahmanabuzed-onepice/reverse-engineering-triage) (`v1.1.0`) | Offline Windows PE static binary triage | `45` Pytest (Py 3.9 &amp; 3.12) | PE headers + prefix magic signatures ONLY (no ELF/APK parsing), Authenticode-aware entropy, Capstone x64 &amp; vectorized XOR |
 | [pdf-document-utilities](https://github.com/abdelrahmanabuzed-onepice/pdf-document-utilities) (`v1.1.0`) | Offline PDF engineering &amp; forensics suite | `42` Pytest (Py 3.11 &amp; 3.9) | Bookmark/AcroForm-preserving AES-256 encryption, full-document XMP/trigger scrubbing |
+| [mcp-shield](https://github.com/abdelrahmanabuzed-onepice/mcp-shield) (`v0.1.1`) | Zero-dep `Go` MCP security scanner &amp; live JSON-RPC proxy | `41` Go tests | Scans `MCP01–MCP08`, SHA-256 lockfile rug-pull defense, SARIF v2.1.0 &amp; stdio firewall (Ubuntu/Windows/macOS) |
+| [arabpos-bridge](https://github.com/abdelrahmanabuzed-onepice/arabpos-bridge) (`v0.1.0`) | Zero-dep `Go` Arabic ESC/POS &amp; ZATCA/ETA E-Tax bridge | `38` Go tests | 58mm/80mm Arabic thermal rasterizer, Saudi ZATCA Phase 2 TLV QR &amp; Egypt ETA e-Receipt signing/outbox |
+| [fatorasnap](https://github.com/abdelrahmanabuzed-onepice/fatorasnap) (`v0.1.0`) | Offline Arabic+English supplier invoice OCR &amp; auditor | `44` Pytest | Integer-piastre accounting audit, auto-healing, WinRT `ar-SA` OCR &amp; Linux DejaVu/MuPDF PDF extraction |
 
 Plus the 2 active showcase repositories: [abdelrahmanabuzed-onepice](https://github.com/abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice) (GitHub profile with automated claim verifier) and [abdelrahmanabuzed-onepice.github.io](https://github.com/abdelrahmanabuzed-onepice/abdelrahmanabuzed-onepice.github.io) (Portfolio Hub &amp; interactive demos).
 
